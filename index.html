@@ -346,6 +346,12 @@ h2 { font-size: clamp(22px, 3.5vw, 34px); margin: 0 0 4px; line-height: 1.25; fo
   border-radius: 99px;
 }
 
+/* Steps & Guarantee */
+.steps { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); counter-reset: step; }
+.step-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px; }
+.step-card::before { counter-increment: step; content: "۰" counter(step); font-weight: 900; font-size: 26px; color: var(--accent); display: block; margin-bottom: 6px; line-height: 1; }
+.step-card b { font-size: 16.5px; display: block; margin-bottom: 5px; }
+
 /* Toolbar & Chips */
 .toolbar {
   display: flex;
@@ -396,8 +402,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
 .summary-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; position: sticky; top: 88px; }
-.file-drop { border: 2px dashed var(--line); border-radius: var(--radius-sm); padding: 14px; text-align: center; background: var(--surface-2); cursor: pointer; font-size: 13.5px; color: var(--muted); }
-.file-drop:hover { border-color: var(--accent); color: var(--text); }
 
 /* OTP Input Box */
 .otp-box { background: var(--soft); border: 1px solid var(--accent); border-radius: var(--radius-md); padding: 16px; display: grid; gap: 12px; }
@@ -521,7 +525,7 @@ const DEFAULT_ARTISTS = [
   {
     id: 1,
     name: 'نیلوفر کامرانی',
-    accountType: 'independent', // independent | studio
+    accountType: 'independent',
     verified: true,
     city: 'تهران',
     style: 'گل و گیاه و طبیعت',
@@ -649,7 +653,7 @@ const store = {
 let artists = store.get('artists', DEFAULT_ARTISTS);
 let currentUser = store.get('user', null);
 let following = store.get('following', []);
-let pendingOtp = null; // { phone, code, role, name, artistId }
+let pendingOtp = null;
 let adminTab = 'orders';
 
 let orders = store.get('orders', null);
@@ -666,7 +670,7 @@ if (!orders) {
       city: 'تهران',
       deliveryMethod: 'ارسال با پیک به هنرمند',
       logisticsStatus: 'در انتظار ارسال وسیله توسط مشتری',
-      sketchStatus: 'none', // none | sent | approved | revision
+      sketchStatus: 'none',
       sketchNote: '',
       targetArtistId: 0,
       selectedArtistId: null,
@@ -723,7 +727,7 @@ if (!orders) {
 
 let studioState = { item: 'sneaker', palIndex: 0, style: 'floral' };
 let artistFilter = { category: 'همه', type: 'all', city: 'همه', onlyOpen: false, sort: 'rating', query: '' };
-let workViewMode = {}; // workId -> boolean (true = before, false = after)
+let workViewMode = {};
 
 // ==================== 3. UTILITIES ====================
 const $ = id => document.getElementById(id);
@@ -933,6 +937,18 @@ const views = {
           <a class="btn ghost sm" href="#artists">همه هنرمندان ←</a>
         </div>
         <div class="grid">${artists.map(renderArtistCard).join('')}</div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <div><h2>فرآیند شفاف سفارش و معامله امن</h2><p class="sub">از ثبت مشخصات وسیله تا تایید پیش‌طرح و تسویه نهایی</p></div>
+        </div>
+        <div class="steps">
+          <div class="step-card"><b>ثبت مشخصات وسیله</b><span class="meta">مدل، جنس سطح و ایده‌ات را وارد کن تا یک یا چند هنرمند قیمت دهند.</span></div>
+          <div class="step-card"><b>پرداخت امن و ارسال</b><span class="meta">پیشنهاد منتخب را بپذیر؛ وجه تا تحویل نهایی نزد پلتفرم محفوظ می‌ماند.</span></div>
+          <div class="step-card"><b>تایید پیش‌طرح اولیه</b><span class="meta">قبل از شروع نقاشی روی وسیله، اتود اولیه هنرمند را بررسی و تایید کن.</span></div>
+          <div class="step-card"><b>تحویل و تسویه</b><span class="meta">اثر هنری ضدآب را تحویل بگیر و با تایید تو، تسویه با هنرمند انجام می‌شود.</span></div>
+        </div>
       </section>
     `;
   },
@@ -1451,7 +1467,6 @@ function submitOrder() {
 
   let targetArtistId = +$('ordArtist').value;
   if (targetArtistId === -1) {
-    // Smart recommendation: pick open artist matching style/kind
     const kind = $('ordKind').value;
     const match = artists.find(a => a.open && a.categories.includes(kind)) || artists.find(a => a.open);
     targetArtistId = match ? match.id : 0;
@@ -1529,7 +1544,7 @@ function acceptQuote(orderId, artistId) {
   const o = orders.find(x => x.id === orderId);
   if (!o) return;
   o.selectedArtistId = artistId;
-  o.st = 2; // پرداخت امن انجام شد
+  o.st = 2;
   o.logisticsStatus = 'پرداخت انجام شد — آماده ارسال وسیله به هنرمند';
   store.set('orders', orders);
   toast('پرداخت امن با موفقیت انجام شد! وجه تا تحویل نهایی نزد دست‌رنگ محفوظ است.', 'ok');
@@ -1563,7 +1578,7 @@ function respondSketch(orderId, approved) {
   if (!o) return;
   if (approved) {
     o.sketchStatus = 'approved';
-    o.st = 4; // در حال اجرای نقاشی
+    o.st = 4;
     toast('پیش‌طرح تایید شد! هنرمند اجرای نهایی را آغاز می‌کند.', 'ok');
   } else {
     o.sketchStatus = 'revision';
@@ -1576,7 +1591,7 @@ function respondSketch(orderId, approved) {
 function completeAndSettle(orderId) {
   const o = orders.find(x => x.id === orderId);
   if (!o) return;
-  o.st = 5; // تحویل و تسویه
+  o.st = 5;
   o.logisticsStatus = 'تحویل مشتری شد و تسویه انجام گرفت';
   store.set('orders', orders);
   toast('تحویل تایید شد و سهم هنرمند (پس از ۱۰٪ کمیسیون) به کیف پول واریز شد!', 'ok');
