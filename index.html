@@ -176,21 +176,11 @@ nav a {
   color: var(--muted);
   white-space: nowrap;
   transition: all 0.2s;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
 }
 nav a:hover, nav a.on {
   color: var(--text);
   background: var(--soft);
   font-weight: 700;
-}
-.nav-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--clay);
-  display: inline-block;
 }
 .header-actions {
   display: flex;
@@ -337,33 +327,25 @@ h1 {
   justify-content: center;
   position: relative;
   overflow: hidden;
-  transition: background-color 0.3s ease;
-}
-.stage-canvas.dark-base {
-  background: #1B1C24;
-  color: #F0EFF4;
 }
 .stage-canvas svg {
   width: 100%;
   height: 100%;
-  max-height: 230px;
+  max-height: 240px;
   color: var(--text);
-}
-.stage-canvas.dark-base svg {
-  color: #E6E6EE;
 }
 .stage-controls {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
   margin-top: 14px;
 }
 .sw { display: flex; gap: 8px; align-items: center; }
 .sw button {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   border: 2.5px solid var(--surface);
   cursor: pointer;
@@ -375,13 +357,13 @@ h1 {
   box-shadow: 0 0 0 2.5px var(--accent);
   transform: scale(1.1);
 }
-.style-pills { display: flex; gap: 5px; flex-wrap: wrap; }
+.style-pills { display: flex; gap: 6px; }
 .style-pills button {
   border: 1px solid var(--line);
   background: var(--surface-2);
-  padding: 4px 10px;
+  padding: 4px 11px;
   border-radius: 99px;
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -389,16 +371,6 @@ h1 {
   background: var(--accent);
   color: var(--on-accent);
   border-color: var(--accent);
-}
-.stage-footer {
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 /* Sections & Headings */
@@ -831,7 +803,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
 .chat-msgs {
   display: grid;
   gap: 8px;
-  max-height: 220px;
+  max-height: 180px;
   overflow-y: auto;
   margin-bottom: 10px;
 }
@@ -847,13 +819,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
   justify-self: start;
 }
 .msg small { display: block; font-size: 11px; color: var(--muted); }
-.msg img.sketch-img {
-  display: block;
-  max-width: 200px;
-  border-radius: 10px;
-  margin-top: 6px;
-  border: 1px solid var(--line);
-}
 
 /* Quick Demo Login Cards */
 .demo-accounts {
@@ -872,8 +837,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
   transition: all 0.15s;
 }
 .demo-btn:hover { border-color: var(--accent); background: var(--soft); }
-.demo-btn b { display: block; font-size: 15px; margin-bottom: 2px; }
-.demo-btn span { font-size: 13px; color: var(--muted); }
 
 /* Modal & Toast */
 .modal-backdrop {
@@ -953,28 +916,13 @@ footer {
 .footer-grid {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.footer-links {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
   align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
-.footer-links button {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: var(--muted);
-  cursor: pointer;
-  font-size: 13.5px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.footer-links button:hover { color: var(--accent); }
 
+
+/* DastRang v2 additions */
 .upload-zone{border:1.5px dashed var(--line);border-radius:14px;padding:16px;background:var(--surface-2)}
 .upload-zone input{background:var(--surface);padding:9px}
 .preview-list{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
@@ -985,32 +933,15 @@ footer {
 .timeline span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--muted)}
 .timeline span.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:800}
 .admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0}
-.admin-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.admin-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
 .admin-panel h3{margin:0 0 8px;font-size:16px}
 .inline-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.order-photo{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);cursor:pointer}
-.tab-pills {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 20px;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 12px;
-  flex-wrap: wrap;
-}
-.tab-pills button {
-  background: transparent;
-  border: 1.5px solid var(--line);
-  padding: 8px 18px;
-  border-radius: 99px;
-  font-weight: 700;
-  font-size: 14px;
-  cursor: pointer;
-}
-.tab-pills button.active {
-  background: var(--accent);
-  color: var(--on-accent);
-  border-color: var(--accent);
-}
+.nav-dot{width:8px;height:8px;border-radius:50%;background:var(--clay);display:inline-block}
+.tab-pills{display:flex;gap:8px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:12px;flex-wrap:wrap}
+.tab-pills button{background:transparent;border:1.5px solid var(--line);padding:8px 18px;border-radius:99px;font-weight:700;font-size:14px;cursor:pointer}
+.tab-pills button.active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.msg img.sketch-img{display:block;max-width:200px;border-radius:10px;margin-top:6px;border:1px solid var(--line);cursor:pointer}
+.order-photo{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
 @media(max-width:600px){.upload-zone{padding:12px}.order-photo{width:64px;height:64px}}
 
 @media (max-width: 860px) {
@@ -1050,14 +981,8 @@ footer {
   <div class="wrap footer-grid">
     <div>
       <strong style="color:var(--text)">دست‌رنگ</strong> — بازار آنلاین هنرمندان مستقل برای نقاشی و شخصی‌سازی روی وسایل شخصی شما.
-      <div style="margin-top:6px;font-size:12.5px">پلتفرم تعاملی سفارش هنر دست · پرداخت امن امانی · تضمین ماندگاری رنگ</div>
     </div>
-    <div class="footer-links">
-      <button onclick="openInfoModal('guide')">راهنمای ارسال وسیله</button>
-      <button onclick="openInfoModal('guarantee')">ضمانت کیفیت و شست‌وشو</button>
-      <button onclick="openInfoModal('terms')">قوانین و کمیسیون</button>
-      <button onclick="resetDemoData()" style="color:var(--clay)">بازنشانی داده‌های نمونه</button>
-    </div>
+    <div>نمونه اولیه تعاملی · سفارش اختصاصی · ارتباط با هنرمندان مستقل</div>
   </div>
 </footer>
 
@@ -1093,7 +1018,6 @@ const DEFAULT_ARTISTS = [
   {
     id: 1,
     name: 'نیلوفر کامرانی',
-    email: 'niloofar@dastrang.ir',
     city: 'تهران',
     style: 'گل و گیاه و طبیعت',
     categories: ['کفش', 'کیف'],
@@ -1113,7 +1037,6 @@ const DEFAULT_ARTISTS = [
   {
     id: 2,
     name: 'آرمان سپهری',
-    email: 'arman@dastrang.ir',
     city: 'اصفهان',
     style: 'انیمه و گرافیتی',
     categories: ['لباس', 'کفش', 'دیجیتال'],
@@ -1132,7 +1055,6 @@ const DEFAULT_ARTISTS = [
   {
     id: 3,
     name: 'مهسا رادمهر',
-    email: 'mahsa@dastrang.ir',
     city: 'شیراز',
     style: 'آبستره و مدرن',
     categories: ['کیف', 'کفش'],
@@ -1151,7 +1073,6 @@ const DEFAULT_ARTISTS = [
   {
     id: 4,
     name: 'داریوش نوری',
-    email: 'dariush@dastrang.ir',
     city: 'تبریز',
     style: 'مینیمال و هندسی',
     categories: ['دیجیتال', 'کیف'],
@@ -1170,19 +1091,19 @@ const DEFAULT_ARTISTS = [
 ];
 
 const INSPIRATION_ITEMS = [
-  { id: 101, artistId: 1, category: 'کفش', title: 'کتانی باغ بهار', item: 'کتانی پارچه‌ای سفید', style: 'گل و گیاه', price: 2700000, pal: 0, seed: 3, desc: 'اجرای گل‌های وحشی با رنگ اکریلیک پارچه و تثبیت حرارتی، کاملاً قابل شست‌وشو.' },
-  { id: 102, artistId: 2, category: 'لباس', title: 'جین نئون توکیو', item: 'ژاکت جین مشکی', style: 'انیمه و گرافیتی', price: 3600000, pal: 3, seed: 7, desc: 'طراحی کاراکتر و تایپوگرافی گرافیتی در پشت ژاکت جین ضخیم.' },
-  { id: 103, artistId: 3, category: 'کیف', title: 'کیف دوشی امواج فیروزه', item: 'کیف چرم طبیعی', style: 'آبستره و مدرن', price: 2500000, pal: 1, seed: 12, desc: 'بافت آبستره با رنگ مخصوص چرم انعطاف‌پذیر بدون ترک‌خوردگی.' },
-  { id: 104, artistId: 4, category: 'دیجیتال', title: 'کنترلر DualSense هندسی', item: 'دسته بازی PS5', style: 'مینیمال و هندسی', price: 3200000, pal: 2, seed: 19, desc: 'رنگ‌آمیزی بدنه کنترلر با خطوط هندسی و کیلر مات ضدتعریق.' },
-  { id: 105, artistId: 1, category: 'کیف', title: 'کیف دوشی شکوفه انار', item: 'کیف کتان کرم', style: 'گل و گیاه', price: 2300000, pal: 4, seed: 25, desc: 'نقاشی شاخه‌های انار با ترکیب رنگ گرم و طبیعی.' },
-  { id: 106, artistId: 2, category: 'کفش', title: 'کتانی سایبرپانک', item: 'کتانی ساقدار', style: 'انیمه و گرافیتی', price: 3400000, pal: 0, seed: 31, desc: 'خطوط جسور و کنتراست بالا برای استایل خیابانی.' },
-  { id: 107, artistId: 4, category: 'دیجیتال', title: 'کاور لپ‌تاپ مدار', item: 'لپ‌تاپ ۱۵ اینچ', style: 'مینیمال و هندسی', price: 4100000, pal: 3, seed: 38, desc: 'طرح مینیمال الهام‌گرفته از بردهای الکترونیکی با رنگ متالیک.' },
-  { id: 108, artistId: 3, category: 'کفش', title: 'بوت چرمی غروب', item: 'نیم‌بوت چرم', style: 'آبستره و مدرن', price: 2900000, pal: 4, seed: 44, desc: 'بازی رنگ‌های گرم خاکی و طلایی روی پاشنه و رویه چرم.' }
+  { id: 101, artistId: 1, title: 'کتانی باغ بهار', item: 'کتانی پارچه‌ای سفید', style: 'گل و گیاه', price: 2700000, pal: 0, seed: 3, desc: 'اجرای گل‌های وحشی با رنگ اکریلیک پارچه و تثبیت حرارتی، کاملاً قابل شست‌وشو.' },
+  { id: 102, artistId: 2, title: 'جین نئون توکیو', item: 'ژاکت جین مشکی', style: 'انیمه و گرافیتی', price: 3600000, pal: 3, seed: 7, desc: 'طراحی کاراکتر و تایپوگرافی گرافیتی در پشت ژاکت جین ضخیم.' },
+  { id: 103, artistId: 3, title: 'کیف دوشی امواج فیروزه', item: 'کیف چرم طبیعی', style: 'آبستره و مدرن', price: 2500000, pal: 1, seed: 12, desc: 'بافت آبستره با رنگ مخصوص چرم انعطاف‌پذیر بدون ترک‌خوردگی.' },
+  { id: 104, artistId: 4, title: 'کنترلر DualSense هندسی', item: 'دسته بازی PS5', style: 'مینیمال و هندسی', price: 3200000, pal: 2, seed: 19, desc: 'رنگ‌آمیزی بدنه کنترلر با خطوط هندسی و کیلر مات ضدتعریق.' },
+  { id: 105, artistId: 1, title: 'کیف دوشی شکوفه انار', item: 'کیف کتان کرم', style: 'گل و گیاه', price: 2300000, pal: 4, seed: 25, desc: 'نقاشی شاخه‌های انار با ترکیب رنگ گرم و طبیعی.' },
+  { id: 106, artistId: 2, title: 'کتانی سایبرپانک', item: 'کتانی ساقدار', style: 'انیمه و گرافیتی', price: 3400000, pal: 0, seed: 31, desc: 'خطوط جسور و کنتراست بالا برای استایل خیابانی.' },
+  { id: 107, artistId: 4, title: 'کاور لپ‌تاپ مدار', item: 'لپ‌تاپ ۱۵ اینچ', style: 'مینیمال و هندسی', price: 4100000, pal: 3, seed: 38, desc: 'طرح مینیمال الهام‌گرفته از بردهای الکترونیکی با رنگ متالیک.' },
+  { id: 108, artistId: 3, title: 'بوت چرمی غروب', item: 'نیم‌بوت چرم', style: 'آبستره و مدرن', price: 2900000, pal: 4, seed: 44, desc: 'بازی رنگ‌های گرم خاکی و طلایی روی پاشنه و رویه چرم.' }
 ];
 
 const STATUS_STEPS = ['در انتظار پیشنهاد', 'پیشنهاد قیمت', 'پرداخت‌شده', 'در حال اجرا', 'تحویل‌شده'];
 
-// ==================== 2. STATE & STORAGE (WITH IMAGE COMPRESSION) ====================
+// ==================== 2. STATE & STORAGE ====================
 const store = {
   get(key, fallback) {
     try {
@@ -1197,7 +1118,7 @@ const store = {
       localStorage.setItem('dastrang_' + key, JSON.stringify(val));
       return true;
     } catch (e) {
-      if (typeof toast === 'function') toast('حافظه مرورگر پر است؛ لطفاً داده‌های قدیمی را پاک کنید یا از عکس کوچک‌تر استفاده کنید.', 'err');
+      if (typeof toast === 'function') toast('ذخیره‌سازی در مرورگر ناموفق بود (حافظه پر است؟).', 'err');
       return false;
     }
   }
@@ -1207,78 +1128,59 @@ const sess = {
   get(k) { try { return JSON.parse(sessionStorage.getItem('dastrang_' + k)); } catch (e) { return null; } },
   set(k, v) { try { sessionStorage.setItem('dastrang_' + k, JSON.stringify(v)); } catch (e) {} }
 };
-
 let artists = store.get('artists', DEFAULT_ARTISTS);
 if (!Array.isArray(artists) || artists.some(a => !a || !Array.isArray(a.reviews) || !Array.isArray(a.categories))) artists = DEFAULT_ARTISTS;
 let currentUser = sess.get('user');
+let loginTab = 'customer';
 let orders = store.get('orders', null);
-let loginTab = 'demo'; // 'demo' | 'customer' | 'artist-register'
 
 if (Array.isArray(orders)) orders.forEach(o => { if (o.st <= 1 && o.selectedArtistId) o.selectedArtistId = null; });
-
-const DEFAULT_ORDERS = [
-  {
-    id: 1700000001,
-    kind: 'کفش',
-    model: 'کتانی سفید کلاسیک',
-    condition: 'در حد نو',
-    material: 'پارچه',
-    area: 'پنل کناری هر دو لنگه',
-    detail: 'متوسط',
-    city: 'تهران',
-    delivery: 'پیک درون‌شهری',
-    targetArtistId: 0,
-    selectedArtistId: null,
-    style: 'گل و گیاه',
-    desc: 'روی کتانی سفیدم طرح گل‌های بابونه و برگ‌های سبز مینیمال می‌خوام.',
-    budget: 2800000,
-    time: '۲ هفته',
-    st: 1,
-    customerEmail: 'customer@dastrang.ir',
-    customerName: 'سارا محمدی',
-    quotes: [
-      { artistId: 1, price: 2600000, days: 10, note: 'با رنگ اکریلیک ضدآب و تثبیت‌کننده نانو اجرا می‌کنم.' },
-      { artistId: 4, price: 2900000, days: 14, note: 'اجرا با سبک مینیمال و خطوط ظریف روی کتانی.' }
-    ],
-    messages: [
-      { from: 'سارا محمدی', by: 'customer@dastrang.ir', thread: 1, text: 'سلام، کتانی من پارچه‌ای هست. رنگش با شست‌وشو نمی‌ره؟', time: '۱۰:۱۵' },
-      { from: 'نیلوفر کامرانی', by: 'niloofar@dastrang.ir', thread: 1, text: 'سلام سارا جان، نه اصلاً؛ بعد از اجرا فیکساتور حرارتی می‌خوره و کاملاً قابل شست‌وشوئه.', time: '۱۰:۲۲' }
-    ],
-    reviewed: false
-  },
-  {
-    id: 1700000002,
-    kind: 'لباس',
-    model: 'ژاکت جین Levi’s',
-    condition: 'استفاده‌شده',
-    material: 'پارچه',
-    area: 'پشت کامل ژاکت',
-    detail: 'پُرجزئیات',
-    city: 'اصفهان',
-    delivery: 'تحویل حضوری',
-    targetArtistId: 2,
-    selectedArtistId: 2,
-    style: 'انیمه و گرافیتی',
-    desc: 'پشت یک ژاکت جین آبی روشن، طرح گرافیتی رنگی با اسم خودم می‌خوام.',
-    budget: 3500000,
-    time: '۲ هفته',
-    st: 3,
-    shippingStatus: 'وسیله دریافت شد',
-    shippingTracking: 'تحویل حضوری در کارگاه اصفهان',
-    customerEmail: 'customer@dastrang.ir',
-    customerName: 'سارا محمدی',
-    quotes: [
-      { artistId: 2, price: 3200000, days: 12, note: 'طرح اولیه قبل از رنگ‌آمیزی براتون ارسال می‌شه.' }
-    ],
-    messages: [
-      { from: 'آرمان سپهری', by: 'arman@dastrang.ir', thread: 2, text: 'طرح اولیه آماده شد و رنگ‌آمیزی زمینه رو شروع کردم.', time: 'دیروز' }
-    ],
-    reviewed: false
-  }
-];
-
+// Seed realistic initial orders on first visit so demo works immediately
 if (!orders) {
-  orders = JSON.parse(JSON.stringify(DEFAULT_ORDERS));
+  orders = [
+    {
+      id: 1700000001,
+      kind: 'کفش',
+      targetArtistId: 0, // عمومی (ارسال به چند هنرمند)
+      selectedArtistId: null,
+      style: 'گل و گیاه',
+      desc: 'روی کتانی سفیدم طرح گل‌های بابونه و برگ‌های سبز مینیمال می‌خوام.',
+      budget: 2800000,
+      time: '۲ هفته',
+      st: 1,
+      customerEmail: 'customer@dastrang.ir',
+      customerName: 'سارا محمدی',
+      quotes: [
+        { artistId: 1, price: 2600000, days: 10, note: 'با رنگ اکریلیک ضدآب و تثبیت‌کننده نانو اجرا می‌کنم.' },
+        { artistId: 4, price: 2900000, days: 14, note: 'اجرا با سبک مینیمال و خطوط ظریف روی کتانی.' }
+      ],
+      messages: [
+        { from: 'سارا محمدی', by: 'customer@dastrang.ir', thread: 1, text: 'سلام، کتانی من پارچه‌ای هست. رنگش با شست‌وشو نمی‌ره؟', time: '۱۰:۱۵' },
+        { from: 'نیلوفر کامرانی', by: 'niloofar@dastrang.ir', thread: 1, text: 'سلام سارا جان، نه اصلاً؛ بعد از اجرا فیکساتور حرارتی می‌خوره و کاملاً قابل شست‌وشوئه.', time: '۱۰:۲۲' }
+      ],
+      reviewed: false
+    },
+    {
+      id: 1700000002,
+      kind: 'لباس',
+      targetArtistId: 2,
+      selectedArtistId: 2,
+      style: 'انیمه و گرافیتی',
+      desc: 'پشت یک ژاکت جین آبی روشن، طرح گرافیتی رنگی با اسم خودم می‌خوام.',
+      budget: 3500000,
+      time: '۲ هفته',
+      st: 3,
+      customerEmail: 'customer@dastrang.ir',
+      customerName: 'سارا محمدی',
+      quotes: [
+        { artistId: 2, price: 3200000, days: 12, note: 'طرح اولیه قبل از رنگ‌آمیزی براتون ارسال می‌شه.' }
+      ],
+      messages: [
+        { from: 'آرمان سپهری', by: 'arman@dastrang.ir', thread: 2, text: 'طرح اولیه آماده شد و رنگ‌آمیزی زمینه رو شروع کردم.', time: 'دیروز' }
+      ],
+      reviewed: false
+    }
+  ];
   store.set('orders', orders);
 }
 
@@ -1286,11 +1188,10 @@ if (!orders) {
 let studioState = {
   item: 'sneaker', // sneaker | hoodie | bag | controller
   palIndex: 0,
-  style: 'floral', // floral | graffiti | minimal
-  darkBase: false
+  style: 'floral' // floral | graffiti | minimal
 };
 
-// Filter States
+// Filter State for Artists page
 let artistFilter = {
   category: 'همه',
   onlyOpen: false,
@@ -1298,42 +1199,14 @@ let artistFilter = {
   query: ''
 };
 
-let inspFilter = {
-  category: 'همه',
-  style: 'همه'
-};
-
 // ==================== 3. HELPERS & UI FEEDBACK ====================
 const $ = id => document.getElementById(id);
 const fa = n => Number(n || 0).toLocaleString('fa-IR');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
-  '&': '&', '<': '<', '>': '>', '"': '"', "'": '''
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 const faDigits = v => String(v).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
 const parseNum = v => parseInt(String(v || '').replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[۰-۹]/g, c => '۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace(/[^\d]/g, ''), 10) || 0;
-
-// Compress image client-side so localStorage never overflows
-function compressImageFile(file, maxWidth = 540, quality = 0.72) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = e => {
-      const img = new Image();
-      img.onload = () => {
-        const scale = Math.min(1, maxWidth / Math.max(img.width, img.height));
-        const canvas = document.createElement('canvas');
-        canvas.width = Math.round(img.width * scale);
-        canvas.height = Math.round(img.height * scale);
-        const ctx = canvas.getContext('2d');
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-        resolve(canvas.toDataURL('image/jpeg', quality));
-      };
-      img.onerror = reject;
-      img.src = e.target.result;
-    };
-    reader.onerror = reject;
-    reader.readAsDataURL(file);
-  });
-}
 
 function toast(msg, type = 'default') {
   const wrap = $('toastWrap');
@@ -1345,6 +1218,7 @@ function toast(msg, type = 'default') {
   setTimeout(() => { if (el.parentNode) el.remove(); }, 4200);
 }
 
+const pubArtists = () => artists.filter(a => a.approved !== false);
 let lastFocus = null;
 function openModal(html) {
   lastFocus = document.activeElement;
@@ -1370,114 +1244,35 @@ document.addEventListener('keydown', e => {
   }
 });
 
-// Theme Toggle with dynamic icon
-function updateThemeIcon(isDark) {
-  const btn = $('themeBtn');
-  if (btn) {
-    btn.textContent = isDark ? '☀️' : '🌙';
-    btn.setAttribute('aria-pressed', isDark);
-  }
-}
-
+// Theme Toggle
 function initTheme() {
   const saved = store.get('theme', null);
   if (saved) document.documentElement.setAttribute('data-theme', saved);
-  const initialDark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  updateThemeIcon(initialDark);
-
   $('themeBtn').onclick = () => {
     const cur = document.documentElement.getAttribute('data-theme');
     const isDark = cur === 'dark' || (!cur && window.matchMedia('(prefers-color-scheme: dark)').matches);
     const next = isDark ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    updateThemeIcon(next === 'dark');
+    $('themeBtn').setAttribute('aria-pressed', next === 'dark');
     store.set('theme', next);
     toast(next === 'dark' ? 'حالت تاریک فعال شد' : 'حالت روشن فعال شد');
   };
 }
 
-function resetDemoData() {
-  openModal(`
-    <h3 id="modalTitle" style="margin-top:0">بازنشانی داده‌های نمونه</h3>
-    <p class="meta">با تأیید این گزینه، تمامی سفارش‌های آزمایشی، تغییرات پروفایل و پیام‌ها به حالت اولیه بازمی‌گردند.</p>
-    <div class="row" style="margin-top:16px">
-      <button class="btn clay" onclick="confirmResetDemo()">بله، بازنشانی شود</button>
-      <button class="btn ghost" onclick="closeModal()">انصراف</button>
-    </div>
-  `);
-}
-
-function confirmResetDemo() {
-  Object.keys(localStorage).forEach(k => { if (k.startsWith('dastrang_')) localStorage.removeItem(k); });
-  sessionStorage.clear();
-  artists = JSON.parse(JSON.stringify(DEFAULT_ARTISTS));
-  orders = JSON.parse(JSON.stringify(DEFAULT_ORDERS));
-  store.set('artists', artists);
-  store.set('orders', orders);
-  currentUser = null;
-  closeModal();
-  toast('داده‌های نمونه به حالت اولیه بازگشتند.', 'ok');
-  location.hash = 'home';
-  route();
-}
-
-function openInfoModal(topic) {
-  const content = {
-    guide: {
-      title: 'راهنمای بسته‌بندی و ارسال وسیله برای هنرمند',
-      body: `
-        <p>۱. <strong>تمیز کردن اولیه:</strong> پیش از ارسال کفش، کیف یا لباس، سطح آن را از گردوغبار و آلودگی تمیز کنید تا رنگ بیشترین چسبندگی را داشته باشد.</p>
-        <p>۲. <strong>بسته‌بندی ایمن:</strong> وسیله را در جعبه مقاوم یا نایلون حباب‌دار قرار دهید؛ به‌ویژه برای کنسول بازی و وسایل دیجیتال.</p>
-        <p>۳. <strong>روش ارسال:</strong> اگر با هنرمند هم‌شهر هستید می‌توانید از پیک درون‌شهری یا تحویل حضوری استفاده کنید؛ در غیر این صورت ارسال با پست پیشتاز یا تیپاکس انجام می‌شود.</p>
-      `
-    },
-    guarantee: {
-      title: 'ضمانت کیفیت و ماندگاری رنگ دست‌رنگ',
-      body: `
-        <p>• تمامی هنرمندان دست‌رنگ از رنگ‌های تخصصی اکریلیک پارچه (مثل Angelus و Pebeo)، رنگ مخصوص چرم و پوشش‌های محافظ نانو/کیلر ضدخش استفاده می‌کنند.</p>
-        <p>• نقاشی روی کفش و لباس در برابر باران و شست‌وشوی دستی با آب سرد کاملاً مقاوم است.</p>
-        <p>• پیش از اجرای نهایی روی وسیله شما، هنرمند اتود یا ترکیب رنگ را در چت سفارش برای تأیید شما ارسال می‌کند.</p>
-      `
-    },
-    terms: {
-      title: 'قوانین پرداخت امن و کمیسیون پلتفرم',
-      body: `
-        <p>• ثبت درخواست قیمت‌گذاری برای مشتریان کاملاً <strong>رایگان</strong> است.</p>
-        <p>• مبلغ سفارش پس از پذیرش پیشنهاد هنرمند نزد دست‌رنگ به امانت می‌ماند و تنها پس از ارسال اثر و تأیید دریافت توسط مشتری به حساب هنرمند واریز می‌شود.</p>
-        <p>• کمیسیون پلتفرم دست‌رنگ از هنرمندان <strong>۱۰٪</strong> از مبلغ هر سفارش موفق است.</p>
-      `
-    }
-  }[topic];
-  if (!content) return;
-  openModal(`<h3 id="modalTitle" style="margin-top:0">${content.title}</h3>${content.body}<button class="btn sm" style="margin-top:12px" onclick="closeModal()">متوجه شدم</button>`);
-}
-
 // ==================== 4. VECTOR ART & LIVE STUDIO ====================
 function generateArtSVG(palIndex, seed) {
   const p = PALETTES[palIndex % PALETTES.length].colors;
-  const variant = seed % 3;
   let shapes = `<rect width="240" height="240" fill="${p[2]}"/>`;
-
-  if (variant === 0) {
-    // Organic & Botanical vibe
-    for (let i = 0; i < 6; i++) {
-      const x = (seed * 41 + i * 59) % 240;
-      const y = (seed * 57 + i * 47) % 240;
-      const r = 24 + ((seed + i * 19) % 48);
-      shapes += `<circle cx="${x}" cy="${y}" r="${r}" fill="${p[i % 2]}" opacity="0.86"/>`;
-    }
-    shapes += `<path d="M-10 ${130 + seed % 50} Q70 ${70 + seed % 40} 130 145 T250 ${105 + seed % 60}" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>`;
-  } else if (variant === 1) {
-    // Geometric & Minimal vibe
-    shapes += `<polygon points="0,240 140,${40 + seed % 40} 240,240" fill="${p[0]}" opacity="0.9"/>`;
-    shapes += `<circle cx="${165 - seed % 40}" cy="${75 + seed % 30}" r="42" fill="${p[1]}" opacity="0.9"/>`;
-    shapes += `<rect x="28" y="34" width="68" height="68" rx="14" fill="#FFFFFF" opacity="0.25"/>`;
-  } else {
-    // Graffiti / Dynamic wave vibe
-    shapes += `<path d="M0 180 Q80 90 160 160 T240 110 V240 H0 Z" fill="${p[0]}" opacity="0.92"/>`;
-    shapes += `<path d="M25 55 L95 115 L155 45 L215 110" stroke="${p[1]}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
-    shapes += `<circle cx="190" cy="180" r="24" fill="#FFFFFF" opacity="0.85"/>`;
+  for (let i = 0; i < 6; i++) {
+    const x = (seed * 41 + i * 59) % 240;
+    const y = (seed * 57 + i * 47) % 240;
+    const r = 24 + ((seed + i * 19) % 52);
+    shapes += `<circle cx="${x}" cy="${y}" r="${r}" fill="${p[i % 2]}" opacity="0.86"/>`;
   }
+  shapes += `
+    <path d="M-10 ${130 + seed % 50} Q70 ${70 + seed % 40} 130 ${145} T250 ${105 + seed % 60}" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M20 ${40 + seed % 30} L${180 - seed % 40} ${200 - seed % 30}" stroke="${p[1]}" stroke-width="4" stroke-dasharray="10 8" opacity="0.7"/>
+  `;
   return `<span class="art"><svg viewBox="0 0 240 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${shapes}</svg></span>`;
 }
 
@@ -1485,8 +1280,9 @@ function renderStudioSVG() {
   const [c1, c2, c3] = PALETTES[studioState.palIndex].colors;
   const st = studioState.style;
 
+  // Pattern overlay depending on style
   const patternOverlay = st === 'floral'
-    ? `<g opacity="0.92">
+    ? `<g opacity="0.9">
          <circle cx="195" cy="122" r="11" fill="${c3}"/>
          <circle cx="195" cy="122" r="4" fill="#fff"/>
          <circle cx="235" cy="135" r="8" fill="#fff"/>
@@ -1494,12 +1290,12 @@ function renderStudioSVG() {
          <path d="M165 142 Q195 110 255 138" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
        </g>`
     : st === 'graffiti'
-    ? `<g opacity="0.94">
+    ? `<g opacity="0.92">
          <path d="M145 145 L175 108 L195 142 L225 104 L255 144" stroke="${c3}" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
          <circle cx="175" cy="108" r="5" fill="#fff"/>
          <circle cx="225" cy="104" r="5" fill="#fff"/>
        </g>`
-    : `<g opacity="0.92">
+    : `<g opacity="0.9">
          <rect x="165" y="112" width="32" height="32" rx="6" fill="${c3}"/>
          <circle cx="228" cy="128" r="16" fill="#fff"/>
          <line x1="150" y1="154" x2="255" y2="154" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
@@ -1538,6 +1334,7 @@ function renderStudioSVG() {
     </svg>`;
   }
 
+  // PS5 Controller
   return `<svg viewBox="0 0 400 230" role="img" aria-label="پیش‌نمایش دسته بازی">
     <path d="M115 74 H285 L318 168 Q324 192 300 196 Q282 198 268 172 L248 144 H152 L132 172 Q118 198 100 196 Q76 192 82 168 Z" fill="${c1}"/>
     <path d="M148 74 H252 L242 126 H158 Z" fill="${c2}"/>
@@ -1547,23 +1344,6 @@ function renderStudioSVG() {
     <circle cx="232" cy="134" r="11" fill="currentColor"/>
     ${patternOverlay}
   </svg>`;
-}
-
-function orderFromStudio() {
-  const kindMap = { sneaker: 'کفش', hoodie: 'لباس', bag: 'کیف', controller: 'دیجیتال' };
-  const itemNameMap = { sneaker: 'کتانی', hoodie: 'هودی', bag: 'کیف دوشی', controller: 'دسته بازی PS5' };
-  const styleMap = { floral: 'گل و گیاه', graffiti: 'انیمه و گرافیتی', minimal: 'مینیمال و هندسی' };
-  const pal = PALETTES[studioState.palIndex];
-
-  store.set('order_draft', {
-    kind: kindMap[studioState.item],
-    artist: '0',
-    style: styleMap[studioState.style],
-    time: '۲ هفته',
-    desc: `طراحی اختصاصی روی ${itemNameMap[studioState.item]} با سبک ${styleMap[studioState.style]} و پالت رنگی «${pal.name}» (${studioState.darkBase ? 'زمینه تیره' : 'زمینه روشن'}).`
-  });
-  location.hash = 'customize';
-  toast('تنظیمات استودیو به فرم سفارش منتقل شد!', 'ok');
 }
 
 // ==================== 5. VIEWS ====================
@@ -1620,7 +1400,6 @@ const views = {
       ['graffiti', 'گرافیتی'],
       ['minimal', 'مینیمال']
     ];
-    const totalWorks = INSPIRATION_ITEMS.length + (store.get('artist_works', []) || []).length;
 
     return `
       <div class="hero">
@@ -1633,7 +1412,7 @@ const views = {
             <a class="btn ghost" href="#customize">ثبت سفارش اختصاصی</a>
           </div>
           <div class="hero-trust">
-            <div><b>${fa(totalWorks)}</b><span>نمونه‌کار در گالری</span></div>
+            <div><b>${fa(INSPIRATION_ITEMS.length)}</b><span>نمونه‌کار در گالری</span></div>
             <div><b>رنگ تخصصی</b><span>مخصوص پارچه، چرم و سطوح سخت</span></div>
             <div><b>پرداخت امن</b><span>تسویه پس از تأیید</span></div>
           </div>
@@ -1645,7 +1424,7 @@ const views = {
               <button aria-pressed="${studioState.item === k}" onclick="updateStudio('item','${k}')">${lbl}</button>
             `).join('')}
           </div>
-          <div class="stage-canvas ${studioState.darkBase ? 'dark-base' : ''}" id="studioCanvas">
+          <div class="stage-canvas" id="studioCanvas">
             ${renderStudioSVG()}
           </div>
           <div class="stage-controls">
@@ -1660,14 +1439,7 @@ const views = {
               ${styleLabels.map(([k, lbl]) => `
                 <button aria-pressed="${studioState.style === k}" onclick="updateStudio('style','${k}')">${lbl}</button>
               `).join('')}
-              <button aria-pressed="${studioState.darkBase}" onclick="updateStudio('darkBase',${!studioState.darkBase})" title="تغییر زمینه روشن و تیره">
-                ${studioState.darkBase ? 'زمینه تیره' : 'زمینه روشن'}
-              </button>
             </div>
-          </div>
-          <div class="stage-footer">
-            <span class="meta" style="font-size:12.5px">پالت: <b>${PALETTES[studioState.palIndex].name}</b></span>
-            <button class="btn sm" onclick="orderFromStudio()">سفارش با همین رنگ و سبک ←</button>
           </div>
         </div>
       </div>
@@ -1690,7 +1462,7 @@ const views = {
           </div>
           <a class="btn ghost sm" href="#artists">همه هنرمندان ←</a>
         </div>
-        <div class="grid">${artists.map(renderArtistCard).join('')}</div>
+        <div class="grid">${pubArtists().map(renderArtistCard).join('')}</div>
       </section>
 
       <section>
@@ -1720,7 +1492,7 @@ const views = {
           </div>
           <div class="g-item">
             <div class="g-icon">💬</div>
-            <div><b>ارتباط مستقیم با هنرمند</b><p class="meta" style="margin:4px 0 0">امکان گفت‌وگو و ارسال اتود اولیه پیش از اجرای نهایی روی وسیله.</p></div>
+            <div><b>ارتباط مستقیم با هنرمند</b><p class="meta" style="margin:4px 0 0">امکان گفت‌وگو و هماهنگی جزئیات پیش‌طرح پیش از اجرای نهایی.</p></div>
           </div>
         </div>
       </section>
@@ -1762,7 +1534,7 @@ const views = {
 
   artists() {
     const cats = ['همه', ...CATEGORIES.map(c => c.key)];
-    let list = artists.filter(a => {
+    let list = pubArtists().filter(a => {
       if (artistFilter.category !== 'همه' && !a.categories.includes(artistFilter.category)) return false;
       if (artistFilter.onlyOpen && !a.open) return false;
       if (artistFilter.query.trim()) {
@@ -1818,8 +1590,7 @@ const views = {
   },
 
   artist(a) {
-    const artistWorks = [...INSPIRATION_ITEMS.filter(w => w.artistId === a.id), ...(store.get('artist_works', []) || []).filter(w => w.artistId === a.id)];
-    const completedCount = orders.filter(o => o.selectedArtistId === a.id && o.st === 4).length;
+    const artistWorks = [...INSPIRATION_ITEMS.filter(w => w.artistId === a.id), ...store.get('artist_works',[]).filter(w=>w.artistId===a.id)];
     return `
       <div class="profile">
         <aside class="profile-side">
@@ -1828,7 +1599,7 @@ const views = {
             <span class="badge ${a.open ? 'ok' : 'busy'}">${a.open ? '● پذیرش سفارش باز است' : '○ ظرفیت فعلاً تکمیل'}</span>
             <span class="rating-pill">★ ${fa(a.rating)} (${fa(a.reviews.length)})</span>
           </div>
-          <button class="btn ghost sm" style="width:100%;margin-bottom:8px" onclick="toggleFavoriteArtist(${a.id})">${(store.get('favorites',[])||[]).includes(a.id)?'♥ دنبال می‌کنی':'♡ دنبال کردن هنرمند'}</button>
+          <button class="btn ghost sm" style="width:100%;margin-bottom:8px" onclick="toggleFavoriteArtist(${a.id})">${store.get('favorites',[]).includes(a.id)?'♥ دنبال می‌کنی':'♡ دنبال کردن هنرمند'}</button>
           <div class="info">
             <div><span>تخصص وسایل</span><b>${esc(a.categories.join('، '))}</b></div>
             <div><span>شروع قیمت</span><b>از ${fa(a.basePrice)} تومان</b></div>
@@ -1837,7 +1608,7 @@ const views = {
           </div>
           ${a.open
             ? `<a class="btn" style="width:100%" href="#customize-${a.id}">ثبت سفارش از ${esc(a.name)}</a>`
-            : `<button class="btn ghost" style="width:100%" onclick="remindCapacity(${a.id})">${(store.get('reminders',[])||[]).includes(a.id)?'✓ یادآور ثبت شد':'اطلاع از باز شدن ظرفیت'}</button>
+            : `<button class="btn ghost" style="width:100%" onclick="remindCapacity(${a.id})">${store.get('reminders',[]).includes(a.id)?'✓ یادآور ثبت شد':'اطلاع از باز شدن ظرفیت'}</button>
                <a class="btn" style="width:100%;margin-top:8px" href="#customize">سفارش به هنرمندان مشابه</a>`
           }
         </aside>
@@ -1848,10 +1619,10 @@ const views = {
           <p class="sub" style="margin-bottom:16px">${esc(a.style)} · ساکن ${esc(a.city)}</p>
           <p style="font-size:16.5px">${esc(a.bio)}</p>
 
-          <div class="profile-banner"><b>آمار فعالیت هنرمند</b><p class="meta" style="margin:6px 0 0">${fa(completedCount)} سفارش تکمیل‌شده در پلتفرم · ${fa(artistWorks.length)} نمونه‌کار ثبت‌شده</p></div>
+          <div class="profile-banner"><b>درباره هنرمند</b><p class="meta" style="margin:6px 0 0">${fa(orders.filter(o=>o.selectedArtistId===a.id&&o.st===4).length)} سفارش تکمیل‌شده در این نمونه · ${fa(artistWorks.length)} نمونه‌کار ثبت‌شده</p></div>
           <h2 style="font-size:22px;margin-top:32px">نمونه‌کارهای اجراشده</h2>
           <div class="gal">
-            ${artistWorks.length ? artistWorks.map(w => `
+            ${artistWorks.map(w => `
               <button class="work-card" onclick="openWorkModal(${w.id})">
                 ${generateArtSVG(w.pal, w.seed)}
                 <div class="w-in">
@@ -1859,12 +1630,12 @@ const views = {
                   <span class="meta">${esc(w.item)} · ${fa(w.price)} تومان</span>
                 </div>
               </button>
-            `).join('') : '<p class="meta">هنوز نمونه‌کاری ثبت نشده است.</p>'}
+            `).join('')}
           </div>
 
           <h2 style="font-size:22px;margin-top:36px">دیدگاه مشتریان (${fa(a.reviews.length)})</h2>
           <div style="display:grid;gap:12px;margin-top:12px">
-            ${a.reviews.length ? a.reviews.map(r => `
+            ${a.reviews.map(r => `
               <div class="ord" style="margin:0">
                 <div style="display:flex;justify-content:space-between">
                   <b>${esc(r.user)}</b>
@@ -1872,7 +1643,7 @@ const views = {
                 </div>
                 <p style="margin:6px 0 0;font-size:14.5px">${esc(r.text)}</p>
               </div>
-            `).join('') : '<p class="meta">هنوز دیدگاهی ثبت نشده است.</p>'}
+            `).join('')}
           </div>
         </div>
       </div>
@@ -1880,59 +1651,29 @@ const views = {
   },
 
   inspiration() {
-    const allWorks = [...INSPIRATION_ITEMS, ...(store.get('artist_works', []) || [])];
-    const cats = ['همه', ...CATEGORIES.map(c => c.key)];
-    const styles = ['همه', 'گل و گیاه', 'انیمه و گرافیتی', 'آبستره و مدرن', 'مینیمال و هندسی'];
-
-    const filtered = allWorks.filter(w => {
-      if (inspFilter.category !== 'همه') {
-        const wCat = w.category || (/کتانی|کفش|بوت/.test(w.item) ? 'کفش' : /ژاکت|هودی|لباس/.test(w.item) ? 'لباس' : /کیف/.test(w.item) ? 'کیف' : 'دیجیتال');
-        if (wCat !== inspFilter.category) return false;
-      }
-      if (inspFilter.style !== 'همه' && !w.style.includes(inspFilter.style)) return false;
-      return true;
-    });
-
     return `
       <section>
         <div class="sec-head">
           <div>
             <h2>گالری الهام</h2>
-            <p class="sub">روی هر اثر کلیک کن تا جزئیات اجرا را ببینی و سفارش مشابه بدهی (${fa(filtered.length)} اثر).</p>
+            <p class="sub">روی هر اثر کلیک کن تا جزئیات اجرا را ببینی و سفارش مشابه بدهی.</p>
           </div>
         </div>
-
-        <div class="toolbar">
-          <div class="chips" role="group" aria-label="فیلتر وسیله">
-            ${cats.map(c => `<button class="chip" aria-pressed="${inspFilter.category === c}" onclick="setInspFilter('category','${c}')">${c}</button>`).join('')}
-          </div>
-          <div class="search-sort">
-            <select aria-label="فیلتر سبک" onchange="setInspFilter('style', this.value)">
-              ${styles.map(s => `<option value="${s}" ${inspFilter.style === s ? 'selected' : ''}>سبک: ${s}</option>`).join('')}
-            </select>
-          </div>
+        <div class="gal" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
+          ${INSPIRATION_ITEMS.map(w => {
+            const ar = artists.find(x => x.id === w.artistId);
+            return `
+              <button class="work-card" onclick="openWorkModal(${w.id})">
+                ${generateArtSVG(w.pal, w.seed)}
+                <div class="w-in">
+                  <b>${esc(w.title)}</b>
+                  <div class="meta">${esc(w.item)} · اثر ${ar ? esc(ar.name) : ''}</div>
+                  <div style="margin-top:6px"><span class="tag">${esc(w.style)}</span></div>
+                </div>
+              </button>
+            `;
+          }).join('')}
         </div>
-
-        ${filtered.length ? `
-          <div class="gal" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-            ${filtered.map(w => {
-              const ar = artists.find(x => x.id === w.artistId);
-              return `
-                <button class="work-card" onclick="openWorkModal(${w.id})">
-                  ${generateArtSVG(w.pal, w.seed)}
-                  <div class="w-in">
-                    <b>${esc(w.title)}</b>
-                    <div class="meta">${esc(w.item)} · اثر ${ar ? esc(ar.name) : ''}</div>
-                    <div style="margin-top:6px;display:flex;justify-content:space-between;align-items:center">
-                      <span class="tag">${esc(w.style)}</span>
-                      <span class="meta" style="font-size:12px">${fa(w.price)} ت</span>
-                    </div>
-                  </div>
-                </button>
-              `;
-            }).join('')}
-          </div>
-        ` : `<div class="ord" style="text-align:center;padding:36px"><p>اثری با این فیلتر پیدا نشد.</p><button class="btn ghost sm" onclick="inspFilter={category:'همه',style:'همه'};route()">نمایش همه آثار</button></div>`}
       </section>
     `;
   },
@@ -1966,7 +1707,7 @@ const views = {
               <label>انتخاب هنرمند
                 <select id="ordArtist" onchange="updateOrderSummary()">
                   <option value="0" ${selectedArtist == '0' ? 'selected' : ''}>ارسال عمومی به چند هنرمند (پیشنهاد ویژه)</option>
-                  ${artists.map(a => `
+                  ${pubArtists().map(a => `
                     <option value="${a.id}" ${selectedArtist == a.id ? 'selected' : ''} ${!a.open ? 'disabled' : ''}>
                       ${esc(a.name)} (${esc(a.style)}) ${!a.open ? '— ظرفیت تکمیل' : ''}
                     </option>
@@ -2026,7 +1767,7 @@ const views = {
               </label>
             </div>
             <div class="upload-zone">
-              <label>عکس وسیله و تصویر مرجع <span class="form-note">حداکثر ۳ عکس (فشرده‌سازی خودکار برای نمایش سریع)</span>
+              <label>عکس وسیله و تصویر مرجع <span class="form-note">حداکثر ۳ عکس (فشرده‌سازی خودکار)، هرکدام تا ۴۵۰ کیلوبایت؛ برای نمایش در نمونه اولیه</span>
                 <input id="ordImages" type="file" accept="image/*" multiple onchange="previewOrderImages(this)">
               </label>
               <div class="preview-list" id="orderImagePreview"></div>
@@ -2044,7 +1785,7 @@ const views = {
                 <input id="ordBudget" inputmode="numeric" placeholder="مثلاً: ۲۵۰۰۰۰۰" value="${esc(draft.budget || '')}">
               </label>
             </div>
-            <label style="display:flex;grid-template-columns:auto 1fr;align-items:center;gap:10px;font-weight:500"><input id="ordConsent" type="checkbox" checked style="width:auto"> می‌پذیرم که قیمت نهایی پس از بررسی وسیله و طرح توسط هنرمند اعلام شود.</label>
+            <label style="display:flex;grid-template-columns:auto 1fr;align-items:center;gap:10px;font-weight:500"><input id="ordConsent" type="checkbox" style="width:auto"> می‌پذیرم که قیمت نهایی پس از بررسی وسیله و طرح توسط هنرمند اعلام شود.</label>
             <button class="btn" type="button" onclick="submitOrder()">ارسال درخواست برای قیمت‌گذاری</button>
           </form>
 
@@ -2061,7 +1802,7 @@ const views = {
   admin() { return isAdmin() ? renderAdminView() : renderAdminLogin(); }
 };
 
-// ==================== 6. ORDER & DASHBOARD LOGIC ====================
+// ==================== 6. ORDER & DASHBOARD LOGIC (BUG-FREE) ====================
 function updateOrderSummary() {
   const box = $('orderSummary');
   if (!box) return;
@@ -2088,16 +1829,30 @@ function renderOrderPreviews() {
   const p = $('orderImagePreview');
   if (p) p.innerHTML = (window.orderImageData || []).map(x => `<img src="${x}" alt="پیش‌نمایش عکس سفارش">`).join('');
 }
+function compressImageFile(file, maxW = 540, q = 0.72) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onload = e => {
+      const img = new Image();
+      img.onload = () => {
+        const k = Math.min(1, maxW / Math.max(img.width, img.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL('image/jpeg', q));
+      };
+      img.onerror = reject; img.src = e.target.result;
+    };
+    fr.onerror = reject; fr.readAsDataURL(file);
+  });
+}
 async function previewOrderImages(input) {
   const files = [...(input.files || [])];
   if (files.length > 3) toast('فقط سه عکس اول انتخاب شدند.');
-  const ok = files.slice(0, 3).filter(f => f.type.startsWith('image/'));
   try {
-    window.orderImageData = await Promise.all(ok.map(f => compressImageFile(f)));
+    window.orderImageData = await Promise.all(files.slice(0, 3).filter(f => f.type.startsWith('image/')).map(f => compressImageFile(f)));
     renderOrderPreviews();
-  } catch (e) {
-    toast('خطا در پردازش تصویر انتخاب‌شده.', 'err');
-  }
+  } catch (e) { toast('خطا در پردازش تصویر انتخاب‌شده.', 'err'); }
 }
 
 function submitOrder() {
@@ -2158,143 +1913,76 @@ function submitOrder() {
   };
 
   orders.unshift(newOrder);
-  if (!store.set('orders', orders)) { orders.shift(); return; }
+  if (!store.set('orders', orders)) { orders.shift(); toast('حافظه مرورگر پر است؛ عکس‌های کمتر یا کوچک‌تر انتخاب کنید.', 'err'); return; }
   window.orderImageData = [];
   toast('درخواست سفارش با موفقیت ثبت شد!', 'ok');
   location.hash = 'account';
 }
 
-function goRegisterArtist() {
-  loginTab = 'artist-register';
-  location.hash = 'account';
-}
-
-function setLoginTab(tab) {
-  loginTab = tab;
-  route();
-}
-
+function goRegisterArtist() { loginTab = 'artist-register'; location.hash = 'account'; route(); }
+function setLoginTab(t) { loginTab = t; route(); }
 function renderLoginView() {
+  const withCode = artists.filter(a => a.codeHash);
   return `
     <section>
-      <div class="sec-head">
-        <div>
-          <h2>ورود یا ساخت حساب کاربری</h2>
-          <p class="sub">برای تست سریع می‌توانید از حساب‌های نمونه استفاده کنید یا حساب جدید بسازید.</p>
-        </div>
-      </div>
-
-      <div class="tab-pills" role="tablist">
-        <button class="${loginTab === 'demo' ? 'active' : ''}" onclick="setLoginTab('demo')">ورود سریع (حساب‌های نمونه)</button>
+      <div class="sec-head"><div><h2>ورود یا ساخت حساب کاربری</h2><p class="sub">مشتری‌ها با نام و ایمیل وارد می‌شوند و هنرمندان با کد دسترسی.</p></div></div>
+      <div class="tab-pills" role="group">
         <button class="${loginTab === 'customer' ? 'active' : ''}" onclick="setLoginTab('customer')">ورود / ثبت‌نام مشتری</button>
+        <button class="${loginTab === 'artist-login' ? 'active' : ''}" onclick="setLoginTab('artist-login')">ورود هنرمند</button>
         <button class="${loginTab === 'artist-register' ? 'active' : ''}" onclick="setLoginTab('artist-register')">ثبت‌نام هنرمند جدید</button>
       </div>
-
-      ${loginTab === 'demo' ? `
-        <div style="max-width:780px">
-          <p class="meta" style="margin-bottom:14px">با یک کلیک وارد پنل مشتری یا پنل هر یک از هنرمندان شوید و تمام مراحل سفارش، پیشنهاد قیمت و چت را امتحان کنید:</p>
-          <div class="demo-accounts">
-            <button class="demo-btn" style="border-color:var(--accent)" onclick="quickLogin('سارا محمدی', 'customer@dastrang.ir', 'customer', 0)">
-              <span class="tag" style="margin-bottom:6px">حساب مشتری</span>
-              <b>سارا محمدی</b>
-              <span>دارای ۲ سفارش فعال و پیشنهادی</span>
-            </button>
-            ${artists.map(a => `
-              <button class="demo-btn" onclick="quickLogin('${esc(a.name)}', '${esc(a.email || 'artist'+a.id+'@dastrang.ir')}', 'artist', ${a.id})">
-                <span class="badge ${a.open ? 'ok' : 'busy'}" style="margin-bottom:6px">حساب هنرمند</span>
-                <b>${esc(a.name)}</b>
-                <span>${esc(a.style)} · ${esc(a.city)}</span>
-              </button>
-            `).join('')}
-          </div>
-        </div>
-      ` : loginTab === 'customer' ? `
+      ${loginTab === 'customer' ? `
         <form class="box" style="max-width:540px" onsubmit="manualLogin();return false">
-          <h3 style="margin:0">ورود یا ثبت‌نام مشتری</h3>
-          <label>نام و نام خانوادگی
-            <input id="loginName" placeholder="مثلاً: علی رضایی">
-          </label>
-          <label>ایمیل
-            <input id="loginEmail" type="email" dir="ltr" placeholder="name@example.com">
-          </label>
+          <label>نام و نام خانوادگی<input id="loginName" placeholder="مثلاً: علی رضایی"></label>
+          <label>ایمیل<input id="loginEmail" type="email" dir="ltr" placeholder="name@example.com"></label>
           <span role="alert" class="field-err" id="loginErr">لطفاً نام و یک ایمیل معتبر وارد کن.</span>
           <button class="btn" type="submit">ورود به پنل مشتری</button>
-        </form>
-      ` : `
+        </form>` : loginTab === 'artist-login' ? `
+        <form class="box" style="max-width:540px" onsubmit="artistLogin();return false">
+          ${withCode.length ? `
+          <label>پروفایل هنرمند<select id="loginArtistId">${withCode.map(a => `<option value="${a.id}">${esc(a.name)}</option>`).join('')}</select></label>
+          <label>کد دسترسی<input id="loginArtistCode" type="password" dir="ltr" autocomplete="current-password"></label>
+          <button class="btn" type="submit">ورود هنرمند</button>` : `<p class="meta">هنوز هیچ هنرمندی کد دسترسی ندارد. ثبت‌نام کنید یا از مدیر بخواهید کدی برای شما ثبت کند.</p>`}
+        </form>` : `
         <form class="box" style="max-width:620px" onsubmit="registerNewArtist();return false">
-          <h3 style="margin:0">ساخت پروفایل هنرمند در دست‌رنگ</h3>
-          <p class="meta" style="margin:0">پروفایل شما بلافاصله در لیست هنرمندان فعال می‌شود و می‌توانید برای سفارش‌ها پیشنهاد قیمت بفرستید.</p>
+          <p class="meta" style="margin:0">پروفایل بعد از تأیید مدیر در لیست هنرمندان نمایش داده می‌شود. می‌توانید تا آن زمان وارد پنل خود شوید و نمونه‌کار اضافه کنید.</p>
           <div class="two">
-            <label>نام و نام خانوادگی / نام هنری
-              <input id="regAName" placeholder="مثلاً: نگار فرهادی">
-            </label>
-            <label>شهر محل سکونت
-              <input id="regACity" placeholder="مثلاً: شیراز">
-            </label>
+            <label>نام نمایشی<input id="regAName" placeholder="مثلاً: نگار فرهادی"></label>
+            <label>شهر<input id="regACity" placeholder="مثلاً: شیراز"></label>
           </div>
           <div class="two">
-            <label>سبک اصلی نقاشی
-              <input id="regAStyle" placeholder="مثلاً: مینیاتور مدرن و تصویرسازی">
-            </label>
-            <label>تخصص وسایل (با ویرگول جدا کنید)
-              <input id="regACats" placeholder="کفش، کیف، لباس" value="کفش، کیف">
-            </label>
+            <label>سبک اصلی<input id="regAStyle" placeholder="مثلاً: مینیاتور مدرن"></label>
+            <label>تخصص وسایل (با ویرگول)<input id="regACats" value="کفش، کیف"></label>
           </div>
           <div class="two">
-            <label>شروع قیمت پایه (تومان)
-              <input id="regAPrice" inputmode="numeric" placeholder="۲۵۰۰۰۰۰" value="2500000">
-            </label>
-            <label>زمان معمول تحویل (روز)
-              <input id="regADays" inputmode="numeric" placeholder="۱۰" value="10">
-            </label>
+            <label>قیمت پایه (تومان)<input id="regAPrice" inputmode="numeric" value="2500000"></label>
+            <label>زمان معمول تحویل (روز)<input id="regADays" inputmode="numeric" value="10"></label>
           </div>
-          <label>معرفی کوتاه و تکنیک اجرا
-            <textarea id="regABio" rows="3" placeholder="درباره تجربه نقاشی روی پارچه، چرم یا گجت‌ها و نوع رنگ‌های مصرفی بنویسید..."></textarea>
-          </label>
-          <button class="btn" type="submit">ساخت پروفایل و ورود به پنل هنرمند</button>
-        </form>
-      `}
-    </section>
-  `;
+          <label>معرفی کوتاه<textarea id="regABio" rows="3"></textarea></label>
+          <label>کد دسترسی برای ورودهای بعدی (حداقل ۶ نویسه)<input id="regACode" type="password" dir="ltr" autocomplete="new-password"></label>
+          <button class="btn" type="submit">ثبت‌نام و ورود به پنل هنرمند</button>
+        </form>`}
+    </section>`;
 }
 
-function registerNewArtist() {
-  const name = $('regAName').value.trim();
-  const city = $('regACity').value.trim() || 'تهران';
-  const style = $('regAStyle').value.trim() || 'تصویرسازی اختصاصی';
+async function registerNewArtist() {
+  const name = $('regAName').value.trim(), code = $('regACode').value;
+  if (!name) { toast('نام نمایشی را وارد کنید.', 'err'); return; }
+  if (code.length < 6) { toast('کد دسترسی باید حداقل ۶ نویسه باشد.', 'err'); return; }
+  const h = await sha256(code);
+  if (h === null) { toast('ثبت‌نام هنرمند فقط روی https یا localhost ممکن است.', 'err'); return; }
   const cats = $('regACats').value.split(/[،,]/).map(x => x.trim()).filter(Boolean);
-  const basePrice = parseNum($('regAPrice').value) || 2500000;
-  const days = parseNum($('regADays').value) || 10;
-  const bio = $('regABio').value.trim() || 'هنرمند مستقل دست‌رنگ؛ اجرای نقاشی ماندگار و ضدآب روی وسایل شخصی شما.';
-
-  if (!name) {
-    toast('لطفاً نام نمایشی خود را وارد کنید.', 'err');
-    return;
-  }
-
-  const newId = Date.now();
-  const email = `artist_${String(newId).slice(-4)}@dastrang.ir`;
-  const newArtist = {
-    id: newId,
-    name,
-    email,
-    city,
-    style,
-    categories: cats.length ? cats : ['کفش', 'کیف'],
-    basePrice,
-    days,
-    worksCount: 0,
-    rating: 5.0,
-    reviewsCount: 0,
-    open: true,
-    pal: artists.length % PALETTES.length,
-    bio,
-    reviews: []
+  const id = Date.now();
+  const a = {
+    id, name, email: `artist_${String(id).slice(-5)}@dastrang.ir`, city: $('regACity').value.trim() || 'تهران',
+    style: $('regAStyle').value.trim() || 'تصویرسازی اختصاصی', categories: cats.length ? cats : ['کفش', 'کیف'],
+    basePrice: parseNum($('regAPrice').value) || 2500000, days: parseNum($('regADays').value) || 10,
+    rating: 5, reviewsCount: 0, open: false, approved: false, codeHash: h, pal: artists.length % PALETTES.length,
+    bio: $('regABio').value.trim() || 'هنرمند مستقل دست‌رنگ.', reviews: []
   };
-
-  artists.unshift(newArtist);
-  store.set('artists', artists);
-  quickLogin(name, email, 'artist', newId);
+  artists.unshift(a);
+  if (!store.set('artists', artists)) { artists.shift(); return; }
+  quickLogin(a.name, a.email, 'artist', id);
 }
 
 function quickLogin(name, email, role, artistId) {
@@ -2303,6 +1991,7 @@ function quickLogin(name, email, role, artistId) {
   sess.set('user', currentUser);
   toast(`خوش آمدی ${name}!`, 'ok');
 
+  // If there was a pending order draft and user logged in as customer, go back to form
   if (role === 'customer' && store.get('order_draft', null)) {
     location.hash = 'customize';
   } else {
@@ -2320,6 +2009,32 @@ function manualLogin() {
   quickLogin(name, email, 'customer', 0);
 }
 
+async function artistLogin() {
+  const a = artists.find(x => x.id === +$('loginArtistId').value);
+  const h = await sha256($('loginArtistCode').value);
+  if (h === null) { toast('ورود هنرمند فقط روی https یا localhost ممکن است.', 'err'); return; }
+  if (!a || !a.codeHash || a.codeHash !== h) { toast('کد دسترسی نادرست است یا هنوز برای شما ثبت نشده.', 'err'); return; }
+  quickLogin(a.name, (a.email || `artist${a.id}@dastrang.ir`), 'artist', a.id);
+}
+
+function adminApproveArtist(id) {
+  if (!isAdmin()) return;
+  const a = artists.find(x => x.id === id); if (!a) return;
+  if (a.approved === false) { a.approved = true; a.open = true; } else { a.approved = false; a.open = false; }
+  store.set('artists', artists); route();
+  toast(a.approved ? 'پروفایل تأیید شد.' : 'پروفایل تعلیق شد.', 'ok');
+}
+async function adminSetArtistCode(id) {
+  if (!isAdmin()) return;
+  const a = artists.find(x => x.id === id); if (!a) return;
+  const c = prompt('کد دسترسی جدید برای ' + a.name + ' (حداقل ۶ نویسه؛ خالی = حذف دسترسی):');
+  if (c === null) return;
+  if (c && c.length < 6) { toast('کد باید حداقل ۶ نویسه باشد.', 'err'); return; }
+  a.codeHash = c ? await sha256(c) : null;
+  store.set('artists', artists); route();
+  toast(c ? 'کد دسترسی ثبت شد؛ آن را به هنرمند بدهید.' : 'دسترسی هنرمند حذف شد.', 'ok');
+}
+
 function logout() {
   currentUser = null;
   sess.set('user', null);
@@ -2331,6 +2046,7 @@ function toggleArtistCapacity(artistId) {
   if (!canEditArtist(artistId)) { toast('دسترسی ندارید.', 'err'); return; }
   const ar = artists.find(a => a.id === artistId);
   if (!ar) return;
+  if (ar.approved === false) { toast('پروفایل شما هنوز توسط مدیر تأیید نشده است.', 'err'); return; }
   ar.open = !ar.open;
   store.set('artists', artists);
   toast(ar.open ? 'پذیرش سفارش‌های جدید فعال شد.' : 'وضعیت شما به «ظرفیت تکمیل» تغییر کرد.', 'ok');
@@ -2349,6 +2065,7 @@ function submitArtistQuote(orderId) {
     return;
   }
 
+  // Remove any previous quote by this same artist if updating
   o.quotes = o.quotes.filter(q => q.artistId !== currentUser.artistId);
   o.quotes.push({ artistId: currentUser.artistId, price, days, note });
 
@@ -2363,43 +2080,18 @@ function remindCapacity(id) {
   if (!r.includes(id)) { r.push(id); store.set('reminders', r); }
   toast('یادآور باز شدن ظرفیت ثبت شد.', 'ok'); route();
 }
-
 function liveSearch(v) {
   artistFilter.query = v;
   const t = document.createElement('template'); t.innerHTML = views.artists();
   ['artistCount', 'artistGrid'].forEach(i => { const n = t.content.getElementById(i), c = $(i); if (n && c) c.innerHTML = n.innerHTML; });
 }
-
-function openPaymentModal(orderId, artistId) {
-  const o = orders.find(x => x.id === orderId);
-  if (!o) return;
-  const q = o.quotes.find(x => x.artistId === artistId);
-  const ar = artists.find(a => a.id === artistId);
-  if (!q || !ar) return;
-
-  openModal(`
-    <h3 id="modalTitle" style="margin-top:0">تأیید پیشنهاد و پرداخت امن</h3>
-    <p class="meta">مبلغ سفارش تا زمان تحویل اثر و تأیید شما نزد دست‌رنگ به امانت می‌ماند.</p>
-    <div class="info">
-      <div><span>هنرمند منتخب</span><b>${esc(ar.name)}</b></div>
-      <div><span>زمان تحویل توافقی</span><b>${fa(q.days)} روز کاری</b></div>
-      <div><span>مبلغ قابل پرداخت</span><b style="color:var(--accent)">${fa(q.price)} تومان</b></div>
-    </div>
-    <div class="row" style="margin-top:16px">
-      <button class="btn teal" onclick="acceptQuote(${orderId}, ${artistId})">تأیید و پرداخت امن</button>
-      <button class="btn ghost" onclick="closeModal()">بازگشت</button>
-    </div>
-  `);
-}
-
 function acceptQuote(orderId, artistId) {
   const o = orders.find(x => x.id === orderId);
   if (!o) return;
   o.selectedArtistId = artistId;
   o.st = 2; // پرداخت‌شده
   store.set('orders', orders);
-  closeModal();
-  toast('پرداخت انجام شد و سفارش به هنرمند ابلاغ گردید!', 'ok');
+  toast('پیشنهاد پذیرفته شد (پرداخت آزمایشی در نمونه اولیه).', 'ok');
   route();
 }
 
@@ -2411,29 +2103,16 @@ function advanceOrderStatus(orderId, nextSt) {
   store.set('orders', orders);
   route();
 }
-
 function confirmReceipt(orderId) {
   const o = orders.find(x => x.id === orderId);
   if (!o || !o.artistDone) return;
   o.st = 4; store.set('orders', orders);
-  toast('دریافت تأیید شد و مبلغ سفارش برای هنرمند آزاد شد.', 'ok'); route();
-}
-
-function confirmCancelOrder(orderId) {
-  openModal(`
-    <h3 id="modalTitle" style="margin-top:0">لغو درخواست سفارش</h3>
-    <p class="meta">آیا از لغو این درخواست مطمئن هستید؟</p>
-    <div class="row" style="margin-top:16px">
-      <button class="btn clay" onclick="cancelOrder(${orderId})">بله، لغو شود</button>
-      <button class="btn ghost" onclick="closeModal()">انصراف</button>
-    </div>
-  `);
+  toast('دریافت تأیید شد و سفارش تسویه شد.', 'ok'); route();
 }
 
 function cancelOrder(orderId) {
   orders = orders.filter(x => x.id !== orderId);
   store.set('orders', orders);
-  closeModal();
   toast('درخواست سفارش لغو شد.');
   route();
 }
@@ -2444,46 +2123,30 @@ function visibleMsgs(o) {
   const me = currentUser.artistId;
   return o.messages.filter(m => m.thread === me || (m.thread == null && (o.selectedArtistId === me || o.targetArtistId === me)));
 }
-
 function recipientSelect(o, isArtist) {
   if (isArtist || o.selectedArtistId || o.targetArtistId) return '';
-  // Only allow messaging artists who quoted on this open order
-  const quotedArtists = o.quotes.map(q => artists.find(a => a.id === q.artistId)).filter(Boolean);
-  if (!quotedArtists.length) return '';
-  return `<select id="msgTo_${o.id}" aria-label="گیرنده پیام" style="margin-bottom:8px;padding:7px 12px;font-size:13px">${quotedArtists.map(a => `<option value="${a.id}">ارسال به: ${esc(a.name)}</option>`).join('')}</select>`;
+  const qa = o.quotes.map(q => artists.find(a => a.id === q.artistId)).filter(Boolean);
+  if (!qa.length) return '';
+  return `<select id="msgTo_${o.id}" aria-label="گیرنده پیام" style="margin-bottom:8px;padding:7px 12px;font-size:13px">${qa.map(a => `<option value="${a.id}">ارسال به: ${esc(a.name)}</option>`).join('')}</select>`;
 }
-
-function sendOrderMessage(orderId, sketchData = null) {
+function openImageLightbox(src) { openModal(`<img src="${src}" alt="بزرگ‌نمایی تصویر" style="width:100%;border-radius:14px;display:block">`); }
+async function sendSketchInChat(orderId, input) {
+  const f = input.files && input.files[0];
+  if (!f || !f.type.startsWith('image/')) return;
+  try { sendOrderMessage(orderId, await compressImageFile(f, 420, 0.7)); } catch (e) { toast('خطا در ارسال تصویر.', 'err'); }
+}
+function sendOrderMessage(orderId, sketch = null) {
   const input = $(`msgInput_${orderId}`);
-  const text = input?.value.trim() || (sketchData ? 'تصویر پیش‌طرح (اتود) ارسال شد:' : '');
-  if (!text && !sketchData) return;
+  const text = input?.value.trim() || (sketch ? 'پیش‌طرح (اتود) ارسال شد:' : '');
+  if (!text) return;
   const o = orders.find(x => x.id === orderId);
   if (!o) return;
   const thread = currentUser.role === 'artist' ? currentUser.artistId : (o.selectedArtistId || o.targetArtistId || +($(`msgTo_${orderId}`)?.value) || 0);
-  if (!thread) { toast('هنوز هنرمندی برای این سفارش پیشنهاد نداده است.', 'err'); return; }
-  o.messages.push({
-    from: currentUser.name,
-    by: currentUser.email,
-    thread,
-    text,
-    sketch: sketchData,
-    time: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' })
-  });
-  if (input) input.value = '';
+  if (!thread) { toast('گیرنده پیام را انتخاب کنید.', 'err'); return; }
+  o.messages.push({ from: currentUser.name, by: currentUser.email, thread, text, sketch, time: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }) });
+  input.value = '';
   store.set('orders', orders);
   route();
-}
-
-async function sendSketchInChat(orderId, fileInput) {
-  const file = fileInput.files?.[0];
-  if (!file || !file.type.startsWith('image/')) return;
-  try {
-    const compressed = await compressImageFile(file, 420, 0.7);
-    sendOrderMessage(orderId, compressed);
-    toast('پیش‌طرح در گفتگو ارسال شد.', 'ok');
-  } catch (e) {
-    toast('خطا در ارسال تصویر.', 'err');
-  }
 }
 
 function openReviewModal(orderId) {
@@ -2498,9 +2161,7 @@ function openReviewModal(orderId) {
         <select id="revRate">
           <option value="5">★★★★★ عالی (۵ از ۵)</option>
           <option value="4">★★★★☆ خوب (۴ از ۵)</option>
-          <option value="3">★★★☆☆ متوسط (۳ از ۵)</option>
-          <option value="2">★★☆☆☆ ضعیف (۲ از ۵)</option>
-          <option value="1">★☆☆☆☆ بد (۱ از ۵)</option>
+          <option value="3">★★★☆☆ متوسط (۳ از ۵)</option><option value="2">★★☆☆☆ ضعیف (۲ از ۵)</option><option value="1">★☆☆☆☆ بد (۱ از ۵)</option>
         </select>
       </label>
       <label>متن دیدگاه
@@ -2535,25 +2196,24 @@ function submitReview(orderId) {
   route();
 }
 
+
 function updateShipping(orderId) {
-  const o = orders.find(x => x.id === orderId); if (!o) return;
-  const current = o.shippingStatus || 'در انتظار هماهنگی';
-  openModal(`<h3 id="modalTitle">وضعیت دریافت و ارسال وسیله</h3><p class="meta">مشتری از طریق خط زمانی سفارش، این وضعیت را مشاهده می‌کند.</p><div style="display:grid;gap:12px"><label>وضعیت<select id="shipStatus"><option ${current==='در انتظار هماهنگی'?'selected':''}>در انتظار هماهنگی</option><option ${current==='هماهنگ‌شده'?'selected':''}>هماهنگ‌شده</option><option ${current==='وسیله دریافت شد'?'selected':''}>وسیله دریافت شد</option><option ${current==='در مسیر بازگشت'?'selected':''}>در مسیر بازگشت</option><option ${current==='تحویل مشتری شد'?'selected':''}>تحویل مشتری شد</option></select></label><label>کد پیگیری / توضیح<input id="shipTrack" value="${esc(o.shippingTracking||'')}" placeholder="کد رهگیری پستی یا توضیح پیک"></label><button class="btn" onclick="saveShipping(${orderId})">ذخیره وضعیت</button></div>`);
+  const o=orders.find(x=>x.id===orderId); if(!o) return;
+  const current=o.shippingStatus||'در انتظار هماهنگی';
+  openModal(`<h3 id="modalTitle">وضعیت دریافت و ارسال وسیله</h3><p class="meta">این بخش صرفاً برای ثبت هماهنگی در نمونه اولیه است.</p><label>وضعیت<select id="shipStatus"><option ${current==='در انتظار هماهنگی'?'selected':''}>در انتظار هماهنگی</option><option ${current==='هماهنگ‌شده'?'selected':''}>هماهنگ‌شده</option><option ${current==='وسیله دریافت شد'?'selected':''}>وسیله دریافت شد</option><option ${current==='در مسیر بازگشت'?'selected':''}>در مسیر بازگشت</option><option ${current==='تحویل مشتری شد'?'selected':''}>تحویل مشتری شد</option></select></label><label>کد پیگیری / توضیح<input id="shipTrack" value="${esc(o.shippingTracking||'')}" placeholder="کد رهگیری یا توضیح"></label><button class="btn" style="margin-top:14px" onclick="saveShipping(${orderId})">ذخیره وضعیت</button>`);
 }
 function saveShipping(orderId){const o=orders.find(x=>x.id===orderId);if(!o)return;o.shippingStatus=$('shipStatus').value;o.shippingTracking=$('shipTrack').value.trim();store.set('orders',orders);closeModal();route();toast('وضعیت ارسال ذخیره شد.','ok');}
-
 function editArtistProfile(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}
  const a=artists.find(x=>x.id===id);if(!a)return;
- openModal(`<h3 id="modalTitle">ویرایش پروفایل هنرمند</h3><div style="display:grid;gap:12px"><label>نام نمایشی<input id="editAName" value="${esc(a.name)}"></label><label>شهر<input id="editACity" value="${esc(a.city)}"></label><label>عنوان تخصص / سبک<input id="editAStyle" value="${esc(a.style)}"></label><label>معرفی و سابقه<textarea id="editABio" rows="4">${esc(a.bio)}</textarea></label><div class="two"><label>قیمت پایه (تومان)<input id="editAPrice" inputmode="numeric" value="${a.basePrice}"></label><label>زمان معمول تحویل (روز)<input id="editADays" inputmode="numeric" value="${a.days}"></label></div><label>تخصص وسایل<input id="editACats" value="${esc(a.categories.join('، '))}" placeholder="کفش، کیف"></label><button class="btn" onclick="saveArtistProfile(${id})">ذخیره تغییرات</button></div>`);
+ openModal(`<h3 id="modalTitle">ویرایش پروفایل هنرمند</h3><div style="display:grid;gap:12px"><label>نام نمایشی<input id="editAName" value="${esc(a.name)}"></label><label>شهر<input id="editACity" value="${esc(a.city)}"></label><label>عنوان تخصص / سبک<input id="editAStyle" value="${esc(a.style)}"></label><label>معرفی و سابقه<textarea id="editABio" rows="5">${esc(a.bio)}</textarea></label><div class="two"><label>قیمت پایه (تومان)<input id="editAPrice" inputmode="numeric" value="${a.basePrice}"></label><label>زمان معمول تحویل (روز)<input id="editADays" inputmode="numeric" value="${a.days}"></label></div><label>تخصص وسایل<input id="editACats" value="${esc(a.categories.join('، '))}" placeholder="کفش، کیف"></label><button class="btn" onclick="saveArtistProfile(${id})">ذخیره تغییرات</button></div>`);
 }
-function saveArtistProfile(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}const a=artists.find(x=>x.id===id);if(!a)return;a.name=$('editAName').value.trim()||a.name;a.city=$('editACity').value.trim();a.style=$('editAStyle').value.trim();a.bio=$('editABio').value.trim();a.basePrice=parseNum($('editAPrice').value)||a.basePrice;a.days=parseNum($('editADays').value)||a.days;a.categories=$('editACats').value.split(/[،,]/).map(x=>x.trim()).filter(Boolean);store.set('artists',artists);if(currentUser?.role==='artist'&¤tUser.artistId===id){currentUser.name=a.name;sess.set('user', currentUser);}closeModal();route();toast('پروفایل هنرمند به‌روزرسانی شد.','ok');}
+function saveArtistProfile(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}const a=artists.find(x=>x.id===id);if(!a)return;a.name=$('editAName').value.trim()||a.name;a.city=$('editACity').value.trim();a.style=$('editAStyle').value.trim();a.bio=$('editABio').value.trim();a.basePrice=parseNum($('editAPrice').value)||a.basePrice;a.days=parseNum($('editADays').value)||a.days;a.categories=$('editACats').value.split(/[،,]/).map(x=>x.trim()).filter(Boolean);store.set('artists',artists);if(currentUser?.role==='artist'&&currentUser.artistId===id){currentUser.name=a.name;sess.set('user', currentUser);}closeModal();route();toast('پروفایل هنرمند به‌روزرسانی شد.','ok');}
 
-function toggleFavoriteArtist(id){let f=store.get('favorites',[])||[];f=f.includes(id)?f.filter(x=>x!==id):[...f,id];store.set('favorites',f);route();toast(f.includes(id)?'هنرمند به علاقه‌مندی‌ها اضافه شد.':'از علاقه‌مندی‌ها حذف شد.','ok');}
-
+function toggleFavoriteArtist(id){let f=store.get('favorites',[]);f=f.includes(id)?f.filter(x=>x!==id):[...f,id];store.set('favorites',f);route();toast(f.includes(id)?'هنرمند به علاقه‌مندی‌ها اضافه شد.':'از علاقه‌مندی‌ها حذف شد.','ok');}
 function addPortfolioWork(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}
- openModal(`<h3 id="modalTitle">افزودن نمونه‌کار جدید</h3><div style="display:grid;gap:12px"><label>عنوان اثر<input id="pwTitle" placeholder="مثلاً کتانی باغ بهار"></label><div class="two"><label>دسته‌بندی وسیله<select id="pwCat">${CATEGORIES.map(c=>`<option value="${c.key}">${c.title}</option>`).join('')}</select></label><label>نام دقیق وسیله<input id="pwItem" placeholder="مثلاً کتانی پارچه‌ای سفید"></label></div><div class="two"><label>سبک<input id="pwStyle" placeholder="مثلاً گل و گیاه"></label><label>قیمت تقریبی اجرا (تومان)<input id="pwPrice" inputmode="numeric" placeholder="۲۵۰۰۰۰۰"></label></div><label>توضیح اثر<textarea id="pwDesc" rows="3"></textarea></label><button class="btn" onclick="savePortfolioWork(${id})">ثبت نمونه‌کار</button></div>`);
+ openModal(`<h3 id="modalTitle">افزودن نمونه‌کار</h3><div style="display:grid;gap:12px"><label>عنوان اثر<input id="pwTitle" placeholder="مثلاً کتانی باغ بهار"></label><label>وسیله<input id="pwItem" placeholder="مثلاً کتانی پارچه‌ای سفید"></label><label>سبک<input id="pwStyle" placeholder="مثلاً گل و گیاه"></label><label>قیمت تقریبی اجرا (تومان)<input id="pwPrice" inputmode="numeric" placeholder="۲۵۰۰۰۰۰"></label><label>توضیح اثر<textarea id="pwDesc" rows="3"></textarea></label><button class="btn" onclick="savePortfolioWork(${id})">ثبت نمونه‌کار</button></div>`);
 }
-function savePortfolioWork(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}const a=artists.find(x=>x.id===id);if(!a)return;const title=$('pwTitle').value.trim(),item=$('pwItem').value.trim();if(!title||!item){toast('عنوان و نوع وسیله را وارد کن.','err');return;}let w=store.get('artist_works',[])||[];w.unshift({id:Date.now(),artistId:id,category:$('pwCat').value,title,item,style:$('pwStyle').value.trim()||a.style,price:parseNum($('pwPrice').value)||a.basePrice,desc:$('pwDesc').value.trim(),pal:a.pal,seed:Date.now()%99});store.set('artist_works',w);closeModal();route();toast('نمونه‌کار به پروفایل و گالری الهام اضافه شد.','ok');}
+function savePortfolioWork(id){if(!canEditArtist(id)){toast('دسترسی ندارید.','err');return;}const a=artists.find(x=>x.id===id);if(!a)return;const title=$('pwTitle').value.trim(),item=$('pwItem').value.trim();if(!title||!item){toast('عنوان و نوع وسیله را وارد کن.','err');return;}let w=store.get('artist_works',[]);w.unshift({id:Date.now(),artistId:id,title,item,style:$('pwStyle').value.trim()||a.style,price:parseNum($('pwPrice').value),desc:$('pwDesc').value.trim(),pal:a.pal,seed:Date.now()%99});store.set('artist_works',w);store.set('artists',artists);closeModal();route();toast('نمونه‌کار به پروفایل اضافه شد.','ok');}
 
 const ADMIN_HASH = '71f75f5956c302485aa9bb8fa14f4dd07ca97d2034fdf6512f16d840d7ad9a0f';
 const ADMIN_ROUTE = 'mgmt-k7q2x';
@@ -2578,7 +2238,7 @@ function renderAdminLogin() {
 }
 function renderAdminView(){
  const revenue=orders.filter(o=>o.st>=2).reduce((n,o)=>n+(o.quotes.find(q=>q.artistId===o.selectedArtistId)?.price||0),0);
- return `<section><div class="sec-head"><div><h2>پنل مدیریت دست‌رنگ</h2><p class="sub">مدیریت هنرمندان، سفارش‌ها و وضعیت تسویه</p></div><button class="btn ghost sm" onclick="adminLogout()">خروج مدیر</button></div><div class="admin-grid"><div class="admin-panel"><span class="meta">تعداد هنرمندان</span><h2>${fa(artists.length)}</h2></div><div class="admin-panel"><span class="meta">کل سفارش‌ها</span><h2>${fa(orders.length)}</h2></div><div class="admin-panel"><span class="meta">سفارش‌های فعال</span><h2>${fa(orders.filter(o=>o.st===2||o.st===3).length)}</h2></div><div class="admin-panel"><span class="meta">ارزش سفارش‌های پذیرفته‌شده</span><h2>${fa(revenue)} تومان</h2></div></div><div class="admin-panel"><h3>مدیریت هنرمندان</h3>${artists.map(a=>`<div class="ord"><div class="ord-head"><div><b>${esc(a.name)}</b><div class="meta">${esc(a.city)} · ${esc(a.style)} · از ${fa(a.basePrice)} تومان</div></div><span class="badge ${a.open?'ok':'busy'}">${a.open?'فعال':'ظرفیت بسته'}</span></div><div class="inline-actions"><button class="btn ghost sm" onclick="editArtistProfile(${a.id})">ویرایش پروفایل</button><button class="btn ghost sm" onclick="toggleArtistCapacity(${a.id})">تغییر وضعیت ظرفیت</button></div></div>`).join('')}</div><div class="admin-panel"><h3>مدیریت سفارش‌ها</h3>${orders.map(o=>`<div class="ord"><div class="ord-head"><b>#${faDigits(String(o.id).slice(-6))} · ${esc(o.kind)} · ${esc(o.customerName||'مشتری')}</b><span class="tag">${STATUS_STEPS[o.st]||'نامشخص'}</span></div><p class="meta">${esc(o.desc)}</p><div class="inline-actions"><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},0)">در انتظار</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},1)">پیشنهادها</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},2)">توافق</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},3)">در حال اجرا</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},4)">تحویل‌شده</button></div></div>`).join('')}</div></section>`;
+ return `<section><div class="sec-head"><div><h2>پنل مدیریت دست‌رنگ</h2><p class="sub">نمای مدیریتی نمونه اولیه؛ در نسخه واقعی باید با بک‌اند امن شود.</p></div><button class="btn ghost sm" onclick="adminLogout()">خروج مدیر</button></div><div class="admin-grid"><div class="admin-panel"><span class="meta">تعداد هنرمندان</span><h2>${fa(artists.length)}</h2></div><div class="admin-panel"><span class="meta">کل سفارش‌ها</span><h2>${fa(orders.length)}</h2></div><div class="admin-panel"><span class="meta">سفارش‌های فعال</span><h2>${fa(orders.filter(o=>o.st===2||o.st===3).length)}</h2></div><div class="admin-panel"><span class="meta">ارزش سفارش‌های پذیرفته‌شده</span><h2>${fa(revenue)} تومان</h2></div></div><div class="admin-panel"><h3>مدیریت هنرمندان</h3>${artists.map(a=>`<div class="ord"><div class="ord-head"><div><b>${esc(a.name)}</b><div class="meta">${esc(a.city)} · ${esc(a.style)} · از ${fa(a.basePrice)} تومان</div></div><span class="badge ${a.approved===false?'warn':a.open?'ok':'busy'}">${a.approved===false?'در انتظار تأیید':a.open?'فعال':'ظرفیت بسته'}</span></div><div class="inline-actions"><button class="btn ghost sm" onclick="editArtistProfile(${a.id})">ویرایش پروفایل</button><button class="btn ghost sm" onclick="toggleArtistCapacity(${a.id})">تغییر وضعیت ظرفیت</button><button class="btn ghost sm" onclick="adminApproveArtist(${a.id})">${a.approved===false?'تأیید پروفایل':'تعلیق پروفایل'}</button><button class="btn ghost sm" onclick="adminSetArtistCode(${a.id})">${a.codeHash?'تغییر کد دسترسی':'ثبت کد دسترسی'}</button></div></div>`).join('')}</div><div class="admin-panel"><h3>مدیریت سفارش‌ها</h3>${orders.map(o=>`<div class="ord"><div class="ord-head"><b>#${faDigits(String(o.id).slice(-6))} · ${esc(o.kind)} · ${esc(o.customerName||'مشتری')}</b><span class="tag">${STATUS_STEPS[o.st]||'نامشخص'}</span></div><p class="meta">${esc(o.desc)}</p><div class="inline-actions"><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},0)">در انتظار</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},1)">پیشنهادها</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},2)">توافق</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},3)">در حال اجرا</button><button class="btn ghost sm" onclick="adminSetOrderStatus(${o.id},4)">تحویل‌شده</button></div></div>`).join('')}</div><div class="admin-panel"><h3>یادآوری زیرساخت نسخه عملیاتی</h3><p class="meta">احراز هویت و نقش مدیر، تأیید مدارک هنرمند، درگاه پرداخت، تسویه و بازپرداخت، فضای ذخیره‌سازی عکس، اعلان پیامکی/ایمیلی، گزارش اختلاف و ثبت رویدادها باید سمت سرور پیاده‌سازی شوند.</p></div></section>`;
 }
 function adminSetOrderStatus(id,st){
   if(!isAdmin())return;const o=orders.find(x=>x.id===id);if(!o)return;
@@ -2593,27 +2253,21 @@ function adminSetOrderStatus(id,st){
 function favHTML() {
   const f = store.get('favorites', []) || [];
   const l = artists.filter(a => f.includes(a.id));
-  return l.length ? `<p class="meta" style="margin-bottom:16px">هنرمندان دنبال‌شده: ${l.map(a => `<a class="tag" href="#artist-${a.id}">${esc(a.name)}</a>`).join(' ')}</p>` : '';
+  return l.length ? `<p class="meta">هنرمندان دنبال‌شده: ${l.map(a => `<a class="tag" href="#artist-${a.id}">${esc(a.name)}</a>`).join(' ')}</p>` : '';
 }
-
-function hasPendingAction() {
-  if (!currentUser) return false;
-  if (currentUser.role === 'artist') {
-    return orders.some(o => !o.selectedArtistId && o.st <= 1 && (o.targetArtistId === currentUser.artistId || o.targetArtistId === 0) && !o.quotes.some(q => q.artistId === currentUser.artistId));
-  }
-  return orders.some(o => o.customerEmail === currentUser.email && (o.st === 1 || (o.st === 3 && o.artistDone)));
-}
-
 function renderDashboardView() {
   const isArtist = currentUser.role === 'artist';
   const myArtistProfile = isArtist ? artists.find(a => a.id === currentUser.artistId) : null;
 
+  // Filter relevant orders cleanly
   const myOrders = orders.filter(o => {
     if (!isArtist) return o.customerEmail === currentUser.email;
+    // Artist sees: orders targeted to them, OR open public orders (targetArtistId === 0) before another artist is selected
     if (o.selectedArtistId) return o.selectedArtistId === currentUser.artistId;
     return o.targetArtistId === currentUser.artistId || o.targetArtistId === 0;
   });
 
+  // Accurate net income calculation: ONLY orders where this artist was actually selected AND order is paid (st >= 2)
   const netIncome = isArtist
     ? myOrders
         .filter(o => o.selectedArtistId === currentUser.artistId && o.st >= 2)
@@ -2654,6 +2308,7 @@ function renderDashboardView() {
         </div>
       </div>
 
+      ${isArtist && myArtistProfile && myArtistProfile.approved === false ? '<div class="ord" style="border-color:var(--gold)"><b>پروفایل شما در انتظار تأیید مدیر است.</b><p class="meta" style="margin:4px 0 0">پس از تأیید در لیست هنرمندان نمایش داده می‌شود و سفارش می‌گیرد.</p></div>' : ''}
       ${isArtist ? '' : favHTML()}
       <div class="stats">${statsHTML}</div>
 
@@ -2672,7 +2327,6 @@ function renderOrderCard(o, isArtist) {
   const targetAr = artists.find(a => a.id === o.targetArtistId);
   const selectedAr = artists.find(a => a.id === o.selectedArtistId);
   const myQuote = isArtist ? o.quotes.find(q => q.artistId === currentUser.artistId) : null;
-  const canChat = isArtist || o.selectedArtistId || o.targetArtistId || o.quotes.length > 0;
 
   let actionArea = '';
 
@@ -2699,20 +2353,18 @@ function renderOrderCard(o, isArtist) {
       }
     }
   } else {
+    // Customer actions
     if (o.st === 0) {
       actionArea = `
         <div class="row" style="margin-top:12px;justify-content:space-between">
           <span class="meta">در انتظار ارسال پیشنهاد از سوی هنرمندان...</span>
-          <button class="btn ghost sm" onclick="confirmCancelOrder(${o.id})">لغو درخواست</button>
+          <button class="btn ghost sm" onclick="cancelOrder(${o.id})">لغو درخواست</button>
         </div>
       `;
     } else if (o.st === 1) {
       actionArea = `
         <div class="quotes-list">
-          <div style="display:flex;justify-content:space-between;align-items:center">
-            <b style="font-size:14px">پیشنهادهای دریافت‌شده (${fa(o.quotes.length)}):</b>
-            <button class="btn ghost sm" style="padding:4px 10px;font-size:12px" onclick="confirmCancelOrder(${o.id})">لغو سفارش</button>
-          </div>
+          <b style="font-size:14px">پیشنهادهای دریافت‌شده (${fa(o.quotes.length)}):</b>
           ${o.quotes.map(q => {
             const qAr = artists.find(a => a.id === q.artistId);
             return `
@@ -2722,7 +2374,7 @@ function renderOrderCard(o, isArtist) {
                   <span class="badge ok" style="margin-inline-start:6px">${fa(q.price)} تومان · ${fa(q.days)} روز</span>
                   <div class="meta" style="margin-top:4px">${esc(q.note)}</div>
                 </div>
-                <button class="btn sm" onclick="openPaymentModal(${o.id}, ${q.artistId})">پذیرش و پرداخت</button>
+                <button class="btn sm" onclick="acceptQuote(${o.id}, ${q.artistId})">پذیرش و پرداخت</button>
               </div>
             `;
           }).join('')}
@@ -2760,7 +2412,7 @@ function renderOrderCard(o, isArtist) {
 
       <p style="margin:10px 0 0">${esc(o.desc)}</p>
       <div class="meta" style="margin-top:8px">${[o.model && `مدل: ${esc(o.model)}`,o.condition && `وضعیت: ${esc(o.condition)}`,o.material && `جنس: ${esc(o.material)}`,o.area && `محل اجرا: ${esc(o.area)}`,o.detail && `جزئیات: ${esc(o.detail)}`,o.city && `شهر: ${esc(o.city)}`,o.delivery && `تحویل: ${esc(o.delivery)}`].filter(Boolean).join(' · ')}</div>
-      ${(o.images||[]).length ? `<div class="preview-list">${o.images.map(src=>`<img class="order-photo" src="${src}" alt="عکس مرجع سفارش" onclick="openImageLightbox('${src}')">`).join('')}</div>` : ''}
+      ${(o.images||[]).length ? `<div class="preview-list">${o.images.map(src=>`<img class="order-photo" src="${src}" alt="عکس مرجع سفارش" onclick="openImageLightbox(this.src)">`).join('')}</div>` : ''}
 
       <div class="status" aria-label="وضعیت سفارش">
         ${STATUS_STEPS.map((label, idx) => {
@@ -2768,35 +2420,28 @@ function renderOrderCard(o, isArtist) {
           return `<span class="${cls}">${label}</span>`;
         }).join('')}
       </div>
-      <div class="timeline"><span class="active">ثبت و بررسی</span><span class="${o.st>=2?'active':''}">توافق قیمت</span><span class="${o.shippingStatus?'active':''}">دریافت وسیله: ${esc(o.shippingStatus || 'در انتظار هماهنگی')}${o.shippingTracking ? ` (${esc(o.shippingTracking)})` : ''}</span><span class="${o.st>=3?'active':''}">اجرای نقاشی</span><span class="${o.st>=4?'active':''}">تحویل نهایی</span></div>
+      <div class="timeline"><span class="active">ثبت و بررسی</span><span class="${o.st>=2?'active':''}">توافق قیمت</span><span class="${o.shippingStatus?'active':''}">دریافت وسیله: ${esc(o.shippingStatus || 'در انتظار هماهنگی')}</span><span class="${o.st>=3?'active':''}">اجرای نقاشی</span><span class="${o.st>=4?'active':''}">تحویل نهایی</span></div>
 
       ${actionArea}
 
-      ${canChat ? `
-        <div class="chat-box">
-          <div class="chat-msgs">
-            ${visibleMsgs(o).map(m => `
-              <div class="msg ${isMine(m) ? 'me' : ''}">
-                <small>${esc(m.from)} · ${esc(m.time)}</small>
-                ${esc(m.text)}
-                ${m.sketch ? `<img class="sketch-img" src="${m.sketch}" alt="پیش‌طرح" onclick="openImageLightbox('${m.sketch}')">` : ''}
-              </div>
-            `).join('')}
-          </div>
-          ${recipientSelect(o, isArtist)}
-          <div class="row">
-            <input id="msgInput_${o.id}" placeholder="ارسال پیام یا هماهنگی درباره این سفارش..." style="flex:1;padding:8px 14px;font-size:14px" onkeydown="if(event.key==='Enter')sendOrderMessage(${o.id})">
-            ${isArtist ? `<label class="btn ghost sm" style="margin:0;cursor:pointer" title="ارسال تصویر پیش‌طرح">📎 اتود<input type="file" accept="image/*" style="display:none" onchange="sendSketchInChat(${o.id}, this)"></label>` : ''}
-            <button class="btn ghost sm" onclick="sendOrderMessage(${o.id})">ارسال پیام</button>
-          </div>
+      <div class="chat-box">
+        <div class="chat-msgs">
+          ${visibleMsgs(o).map(m => `
+            <div class="msg ${isMine(m) ? 'me' : ''}">
+              <small>${esc(m.from)} · ${esc(m.time)}</small>
+              ${esc(m.text)}
+              ${m.sketch ? `<img class="sketch-img" src="${m.sketch}" alt="پیش‌طرح" onclick="openImageLightbox(this.src)">` : ''}
+            </div>
+          `).join('')}
         </div>
-      ` : ''}
+        ${recipientSelect(o, isArtist)}
+        <div class="row">
+          <input id="msgInput_${o.id}" placeholder="ارسال پیام یا هماهنگی درباره این سفارش..." style="flex:1;padding:8px 14px;font-size:14px" onkeydown="if(event.key==='Enter')sendOrderMessage(${o.id})">
+          ${isArtist ? `<label class="btn ghost sm" style="margin:0;cursor:pointer" title="ارسال پیش‌طرح">📎 اتود<input type="file" accept="image/*" style="display:none" onchange="sendSketchInChat(${o.id}, this)"></label>` : ''}<button class="btn ghost sm" onclick="sendOrderMessage(${o.id})">ارسال پیام</button>
+        </div>
+      </div>
     </article>
   `;
-}
-
-function openImageLightbox(src) {
-  openModal(`<img src="${src}" alt="بزرگ‌نمایی تصویر" style="width:100%;border-radius:14px;display:block">`);
 }
 
 // ==================== 7. INTERACTION HANDLERS & ROUTER ====================
@@ -2815,18 +2460,13 @@ function setArtistFilter(key, val) {
   route();
 }
 
-function setInspFilter(key, val) {
-  inspFilter[key] = val;
-  route();
-}
-
 function resetArtistFilters() {
   artistFilter = { category: 'همه', onlyOpen: false, sort: 'rating', query: '' };
   route();
 }
 
 function openWorkModal(workId) {
-  const w = [...INSPIRATION_ITEMS, ...(store.get('artist_works',[])||[])].find(x => x.id === workId);
+  const w = [...INSPIRATION_ITEMS, ...store.get('artist_works',[])].find(x => x.id === workId);
   if (!w) return;
   const ar = artists.find(a => a.id === w.artistId);
 
@@ -2851,7 +2491,7 @@ function orderSimilarWork(workId) {
   const kindOf = t => /کتانی|کفش|بوت|پوتین|صندل/.test(t) ? 'کفش' : /ژاکت|هودی|لباس|تی‌شرت|مانتو|کت/.test(t) ? 'لباس' : /کیف|کوله|قاب/.test(t) ? 'کیف' : 'دیجیتال';
   const ar = artists.find(a => a.id === w.artistId);
   store.set('order_draft', {
-    kind: w.category || kindOf(w.item),
+    kind: kindOf(w.item),
     artist: ar && ar.open ? ar.id : 0,
     style: w.style,
     time: '۲ هفته',
@@ -2863,6 +2503,11 @@ function orderSimilarWork(workId) {
   toast('مشخصات اثر در فرم سفارش قرار گرفت!', 'ok');
 }
 
+function hasPendingAction() {
+  if (!currentUser) return false;
+  if (currentUser.role === 'artist') return orders.some(o => !o.selectedArtistId && o.st <= 1 && (o.targetArtistId === currentUser.artistId || o.targetArtistId === 0) && !o.quotes.some(q => q.artistId === currentUser.artistId));
+  return orders.some(o => o.customerEmail === currentUser.email && (o.st === 1 || (o.st === 3 && o.artistDone)));
+}
 let lastHash = null;
 function route() {
   const hash = (location.hash || '#home').slice(1);
@@ -2874,7 +2519,7 @@ function route() {
   let html = '';
   if (hash.startsWith('artist-')) {
     const ar = artists.find(x => x.id === +hash.split('-')[1]);
-    html = ar ? views.artist(ar) : views.artists();
+    html = (ar && (ar.approved !== false || canEditArtist(ar.id))) ? views.artist(ar) : views.artists();
   } else if (hash.startsWith('customize')) {
     html = views.customize(hash.split('-')[1]);
   } else if (hash === ADMIN_ROUTE) {
@@ -2894,14 +2539,7 @@ function route() {
   const hd = app.querySelector('h1') || app.querySelector('h2');
   if (hd && hd.tagName === 'H2') { hd.setAttribute('role', 'heading'); hd.setAttribute('aria-level', '1'); }
   document.title = (hd ? hd.textContent.trim().slice(0, 50) + ' | ' : '') + 'دست‌رنگ';
-
-  const accEl = $('acc');
-  if (currentUser) {
-    accEl.innerHTML = `پنل (${esc(currentUser.name.split(' ')[0])})${hasPendingAction() ? ' <span class="nav-dot" title="نیازمند توجه"></span>' : ''}`;
-  } else {
-    accEl.textContent = 'ورود / پنل';
-  }
-
+  $('acc').innerHTML = currentUser ? `پنل (${esc(currentUser.name.split(' ')[0])})${hasPendingAction() ? ' <span class="nav-dot" title="نیازمند توجه"></span>' : ''}` : 'ورود / پنل';
   document.querySelectorAll('nav a').forEach(a => {
     const t = a.dataset.n;
     a.classList.toggle('on', hash === t || (t === 'artists' && hash.startsWith('artist-')) || (t === 'customize' && hash.startsWith('customize')) || (t === 'account' && hash === 'account'));
@@ -2911,9 +2549,7 @@ function route() {
 
 window.addEventListener('storage', e => {
   if (!e.key || !e.key.startsWith('dastrang_')) return;
-  orders = store.get('orders', orders);
-  artists = store.get('artists', artists);
-  // Avoid interrupting user typing in another tab
+  orders = store.get('orders', orders); artists = store.get('artists', artists);
   if (document.activeElement && ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
   route();
 });
